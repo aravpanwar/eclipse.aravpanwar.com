@@ -24,7 +24,7 @@
   "TD": "Chad",
   "TG": "Togo"
  },
- "count": 862,
+ "count": 864,
  "places": [
   {
    "geonameid": 2325457,
@@ -875,6 +875,23 @@
    "sun_altitude_deg": 37.95,
    "km_to_edge_of_totality": 6.45,
    "km_to_centre_line": 73.59
+  },
+  {
+   "geonameid": 1335232,
+   "name": "Talagang",
+   "country_code": "PK",
+   "country": "Pakistan",
+   "latitude": 33.07278,
+   "longitude": 71.93222,
+   "elevation_m": 476,
+   "population": 79431,
+   "timezone": "Asia/Karachi",
+   "obscuration_percent": 99.949,
+   "magnitude": 0.99852,
+   "max_eclipse_ut_hours": 11.864453,
+   "sun_altitude_deg": 18.24,
+   "km_to_edge_of_totality": 6.5,
+   "km_to_centre_line": 65.22
   },
   {
    "geonameid": 285629,
@@ -9069,6 +9086,23 @@
    "sun_altitude_deg": 38.01,
    "km_to_edge_of_totality": 62.13,
    "km_to_centre_line": 132.36
+  },
+  {
+   "geonameid": 2338612,
+   "name": "Ichemidiara Commuity",
+   "country_code": "NG",
+   "country": "Nigeria",
+   "latitude": 5.66526,
+   "longitude": 5.76564,
+   "elevation_m": 11,
+   "population": 5000,
+   "timezone": "Africa/Lagos",
+   "obscuration_percent": 98.608,
+   "magnitude": 0.98325,
+   "max_eclipse_ut_hours": 9.38484,
+   "sun_altitude_deg": 54.27,
+   "km_to_edge_of_totality": 62.2,
+   "km_to_centre_line": 137.66
   },
   {
    "geonameid": 2331694,
