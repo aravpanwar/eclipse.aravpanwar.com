@@ -16,7 +16,9 @@ permissions:
 
 jobs:
   check:
+    # Editing a pull request this already closed would otherwise comment again.
     if: >-
+      github.event.pull_request.state == 'open' &&
       github.event.pull_request.author_association != 'OWNER' &&
       github.event.pull_request.author_association != 'MEMBER' &&
       github.event.pull_request.author_association != 'COLLABORATOR'
@@ -35,14 +37,18 @@ jobs:
             | grep -oiE "(^|[^/[:alnum:]])#[0-9]+|github\.com/${REPO}/issues/[0-9]+" \
             | grep -oE '[0-9]+$' | sort -u || true)
 
-          # A failed lookup stops the check without closing anything: an
-          # outage on GitHub's side is not a missing approval.
+          # A missing issue just doesn't count. Any other API failure stops the
+          # check without closing anything, so a GitHub outage can't close a
+          # valid pull request; rerun the check once the API is back.
           for n in $nums; do
-            if ! approved=$(gh api "repos/${REPO}/issues/${n}" \
-                --jq 'if .pull_request == null then ([.labels[].name] | index("approved") != null) else false end'); then
-              echo "couldn't look up issue #${n}, leaving the pull request open"
+            if ! issue=$(gh api "repos/${REPO}/issues/${n}" 2>api-error.txt); then
+              if grep -qE 'HTTP (404|410)' api-error.txt; then continue; fi
+              echo "couldn't read issue #${n}, leaving the pull request open:"
+              cat api-error.txt
               exit 1
             fi
+            approved=$(printf '%s' "$issue" \
+              | jq 'select(.pull_request == null and .state == "open") | [.labels[].name] | index("approved") != null')
             if [ "$approved" = "true" ]; then
               echo "linked to approved issue #${n}"
               exit 0
