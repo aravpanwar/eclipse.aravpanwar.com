@@ -97,6 +97,22 @@ class Advisory:
         return asdict(self)
 
 
+def for_site(by_country: dict, names: dict) -> dict:
+    """The advisories as the page reads them, from the dataset's by_country.
+
+    names are the dataset's own country names: the FCDO files Cocos and
+    Christmas Island under Australia, and its page title would name them that.
+    """
+    return {cc: {
+        'country': names.get(cc, a['country']),
+        'worst': a['worst'],
+        'label': a['labels'][0] if a['labels'] else None,
+        'regions': a['regions'],
+        'reviewed': (a['reviewed_at'] or '')[:10],
+        'url': a['url'],
+    } for cc, a in by_country.items()}
+
+
 def _rank(status: str) -> int:
     """Severity rank, lower is worse.
 

@@ -25,8 +25,8 @@
    "magnitude": 0.99802,
    "max_eclipse_ut_hours": 17.834706,
    "sun_altitude_deg": 2.68,
-   "km_to_edge_of_totality": 56.47,
-   "km_to_centre_line": 537.76
+   "km_to_edge_of_totality": 58.12,
+   "km_to_centre_line": 537.8
   },
   {
    "geonameid": 5880568,
@@ -42,8 +42,8 @@
    "magnitude": 0.99568,
    "max_eclipse_ut_hours": 17.683395,
    "sun_altitude_deg": 9.61,
-   "km_to_edge_of_totality": 64.04,
-   "km_to_centre_line": 445.23
+   "km_to_edge_of_totality": 63.17,
+   "km_to_centre_line": 445.14
   }
  ]
 }

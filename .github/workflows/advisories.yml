@@ -1,0 +1,47 @@
+# Fetches the UK travel advice again every week for the eclipses still to
+# come, and pushes only when the advice itself has changed. The places, times
+# and paths are left as the last full build made them. It needs nothing but
+# Python's standard library, so it installs nothing.
+#
+# Like home.yml, it turns itself on again through the API on each run, since
+# GitHub turns off a scheduled workflow after 60 days without a push.
+name: advisories
+
+on:
+  schedule:
+    - cron: '40 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+  pages: write
+
+jobs:
+  advisories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: fetch the advice again
+        run: python scripts/refresh_advisories.py
+      - name: push if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet data/out docs/data; then
+            echo 'no change'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'refresh travel advice for the upcoming eclipses'
+          git push
+          # Pushes made with this token may not start a Pages build on their own.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+      - name: keep the schedule on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/advisories.yml/enable"

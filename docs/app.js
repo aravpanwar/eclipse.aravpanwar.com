@@ -276,13 +276,14 @@ function outsideGroupHtml(outs, focusId) {
     const sel = p.i === state.selected ? ' sel' : '';
     const tab = p.i === focusId ? 0 : -1;
     const label = `${p.n}, ${countryName(p.c)}. Outside the path of totality: `
-      + `${p.v.toFixed(1)}% of the sun covered at ${p.m} local time, `
+      + (p.a < 0 ? 'the Sun is below the horizon at the peak, '
+                 : `${p.v.toFixed(1)}% of the sun covered at ${p.m} local time, `)
       + `${Math.round(p.e)} km in a straight line to the edge of totality.`;
     html += `<div class="row out${sel}" data-id="${p.i}" tabindex="${tab}"
       role="row" aria-selected="${p.i === state.selected}" aria-label="${esc(label)}">
       <div class="nm" role="cell">${esc(p.n)} <span class="cc">${p.c}</span></div>
       <div class="num" role="cell">${p.m}</div>
-      <div class="num dur" role="cell">${p.v.toFixed(1)}%</div>
+      <div class="num dur" role="cell">${p.a < 0 ? 'Sun down' : `${p.v.toFixed(1)}%`}</div>
       <div class="num" role="cell">${Math.round(p.e)} km</div>
     </div>`;
   }
@@ -391,13 +392,13 @@ function render() {
       // with arrow keys. Without this a keyboard user has to press Tab once
       // per place to get past the table.
       const tab = p.i === focusId ? 0 : -1;
-      const label = `${p.n}. Totality ${p.t0 ? `from ${p.t0} local time, ` : ''}`
+      const label = `${p.n}. Totality ${p.t0 ? `from ${p.t0} local time${p.dl ? ` on ${p.dl}` : ''}, ` : ''}`
         + `${mmss(p.d)} long.${state.hasCloud ? ` ${fmtPct(p.w)} ${MONTH} cloud.` : ''}`;
       html += `<div class="row${sel}" data-id="${p.i}" tabindex="${tab}"
         role="row" aria-selected="${p.i === state.selected}"
         aria-label="${esc(label)}">
         <div class="nm" role="cell">${esc(p.n)}</div>
-        <div class="num" role="cell">${p.t0 || 'n/a'}</div>
+        <div class="num" role="cell">${p.t0 || 'n/a'}${p.dl ? `<span class="dl">${esc(p.dl)}</span>` : ''}</div>
         <div class="num dur" role="cell">${mmss(p.d)}</div>
         <div class="num" role="cell">${fmtPct(p.w)}</div>
       </div>`;
@@ -741,6 +742,8 @@ function drawCircle() {
 const STACKED = window.matchMedia('(max-width: 900px)');
 
 function centreOn(p, animate) {
+  // Without a map (MapLibre blocked or failed) the list and card still work.
+  if (!map) return;
   const opts = { center: [p.x, p.y] };
   // easeTo even when not animating: jumpTo ignores offset.
   map.easeTo({ ...opts, duration: animate ? 500 : 0 });
@@ -794,7 +797,7 @@ function showTip(id) {
     return;
   }
   const text = p.v != null
-    ? `${p.v.toFixed(1)}% covered, ${Math.round(p.e)} km to totality`
+    ? `${p.a < 0 ? 'Sun below the horizon at the peak' : `${p.v.toFixed(1)}% covered`}, ${Math.round(p.e)} km to totality`
     : `${p.t0 ? `${p.t0}, ` : ''}${mmss(p.d)}`;
   if (!tip) {
     tip = new maplibregl.Popup({
@@ -854,12 +857,15 @@ function renderTown() {
       <div><div class="tc-big">${mmss(p.d)}</div>
         <div class="tc-sub">of totality</div></div>
       <div><div class="tc-time">${p.t0 ? `${p.t0} to ${p.t1}` : 'n/a'}</div>
-        <div class="tc-sub">local time${p.off ? `, ${p.off}` : ''}</div></div>
+        <div class="tc-sub">local time${p.off ? `, ${p.off}` : ''}${p.dl ? `, ${esc(p.dl)}` : ''}</div></div>
     </div>
     <dl class="tc-facts">
       ${TC(`${MONTH} cloud`, state.hasCloud ? fmtPct(p.w) : 'not yet')}${TC('Sun altitude', `${p.a.toFixed(0)}°`)}
       ${TC('From centre line', `${fmtKm(p.k)} km`)}
     </dl>
+    <p class="tc-safe">${WARN_ICON}<span>Predicted times, good to a few seconds.
+      Keep eclipse glasses on until the Sun is completely covered, and put them
+      back on as soon as it starts to reappear.</span></p>
     ${stayLink(p)}
     ${advLine(adv, country, `The named areas are under ${esc(country)} in the list.`)}`;
   el.hidden = false;
@@ -878,17 +884,20 @@ function renderOutsideTown(el, p) {
   el.innerHTML = `
     <div class="tc-head"><h2>${esc(p.n)}</h2><span class="tc-cc">${esc(countryName(p.c))}</span>
       <button type="button" class="tc-close" aria-label="Close ${esc(p.n)}">×</button></div>
-    <p class="tc-kind">Outside the path of totality: a partial eclipse here</p>
+    <p class="tc-kind">${p.a < 0
+      ? `Outside the path of totality. At the peak the Sun is below the horizon
+         here, so at most part of the eclipse can be seen ${p.m < '12' ? 'after sunrise' : 'before sunset'}.`
+      : 'Outside the path of totality: a partial eclipse here'}</p>
     <div class="tc-main">
       <div><div class="tc-big">${p.v.toFixed(1)}%</div>
         <div class="tc-sub">of the sun covered at its peak</div></div>
       <div><div class="tc-time">${p.m}</div>
-        <div class="tc-sub">local time, ${fmtOff(p.o)}</div></div>
+        <div class="tc-sub">local time, ${fmtOff(p.o)}${p.dl ? `, ${esc(p.dl)}` : ''}</div></div>
     </div>
     <dl class="tc-facts">
       ${TC('To the edge of totality', `${fmtKm(p.e)} km`)}
       ${TC('To the centre line', `${fmtKm(p.k)} km`)}
-      ${TC('Sun altitude', `${p.a.toFixed(0)}°`)}
+      ${TC('Sun altitude', p.a < 0 ? 'below the horizon' : `${p.a.toFixed(0)}°`)}
     </dl>
     <p class="tc-note">Straight-line distances, not road distances. Totality is
       longest along the centre line.</p>
@@ -1113,6 +1122,9 @@ async function main() {
     .map((n) => String(n).padStart(2, '0')).join('-');
   const passedNote = document.getElementById('passed');
   if (passedNote) passedNote.hidden = !passed;
+  // Advice fetched before an eclipse says nothing about a trip that can no
+  // longer be made, so it is put away once the date has gone.
+  if (passed) state.data.advisories = {};
   if (!state.hasCloud) {
     document.body.classList.add('nocloud');
     const note = document.getElementById('nocloud');

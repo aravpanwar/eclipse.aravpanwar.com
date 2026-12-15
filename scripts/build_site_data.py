@@ -18,6 +18,7 @@ That needs a current tz database: install tzdata 2026.3 or later.
 """
 import importlib.metadata
 import json
+import math
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -26,7 +27,7 @@ from zoneinfo import ZoneInfo
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
-from eclipse import event  # noqa: E402
+from eclipse import advisories, event  # noqa: E402
 
 EVENT = event.from_argv()
 # A path drawn past 180 degrees gets its towns in the same range, so the map
@@ -50,17 +51,36 @@ except importlib.metadata.PackageNotFoundError:
     TZ_VERSION = 'system'
 
 
+def to_second(t):
+    return (t + timedelta(microseconds=500_000)).replace(microsecond=0)
+
+
+def local_date(t):
+    """'31 March' where the local date is not the eclipse's date, else None.
+
+    2033's path starts in Russia east of the date line, where the eclipse of
+    30 March UTC falls on the morning of 31 March.
+    """
+    return None if t.date() == DAY.date() else f'{t.day} {t:%B}'
+
+
 def local_times(p):
-    """Start and end of totality as local HH:MM, truncated, and the UTC offset in minutes."""
+    """Start and end of totality as local HH:MM:SS, the UTC offset in minutes, and the date.
+
+    To the second, not the minute: a start cut to the minute reads up to a
+    minute early, and someone could take their glasses off by it.
+    """
     mid = DAY + timedelta(hours=p['max_eclipse_ut_hours'])
     half = timedelta(seconds=p['duration_seconds'] / 2)
-    start = (mid - half).replace(microsecond=0).astimezone(ZoneInfo(p['timezone']))
-    end = (mid + half).astimezone(ZoneInfo(p['timezone']))
-    return start.strftime('%H:%M'), end.strftime('%H:%M'), int(start.utcoffset().total_seconds() // 60)
+    zone = ZoneInfo(p['timezone'])
+    start = to_second(mid - half).astimezone(zone)
+    end = to_second(mid + half).astimezone(zone)
+    return (start.strftime('%H:%M:%S'), end.strftime('%H:%M:%S'),
+            int(start.utcoffset().total_seconds() // 60), local_date(start))
 
 places = []
 for p in src['places']:
-    t0, t1, offset = local_times(p)
+    t0, t1, offset, date = local_times(p)
     places.append({
         'i': p['geonameid'],
         'n': p['name'],
@@ -79,21 +99,11 @@ for p in src['places']:
         't0': t0,
         't1': t1,
         'o': offset,
+        **({'dl': date} if date else {}),
     })
 
-# Names from this dataset's own list: the FCDO files Cocos and Christmas
-# Island under Australia, and its page title would name them that.
 names = {p['country_code']: p['country'] for p in src['places']}
-adv = {}
-for cc, a in src['advisories']['by_country'].items():
-    adv[cc] = {
-        'country': names.get(cc, a['country']),
-        'worst': a['worst'],
-        'label': a['labels'][0] if a['labels'] else None,
-        'regions': a['regions'],
-        'reviewed': (a['reviewed_at'] or '')[:10],
-        'url': a['url'],
-    }
+adv = advisories.for_site(src['advisories']['by_country'], names)
 
 payload = {
     'event': {
@@ -131,9 +141,13 @@ for p in outside_src['places']:
         'y': round(p['latitude'], 4),
         'x': round(event.frame(p['longitude'], WINDOW), 4),
         'p': p['population'],
-        'v': round(p['obscuration_percent'], 1),
+        # Rounded down, and never 100: a partial eclipse of 99.96% must not
+        # read 100.0%. The dataset keeps three decimals, so 99.9996 is stored
+        # as 100.000 there.
+        'v': min(math.floor(p['obscuration_percent'] * 10) / 10, 99.9),
         'm': mid.strftime('%H:%M'),
         'o': int(mid.utcoffset().total_seconds() // 60),
+        **({'dl': local_date(mid)} if local_date(mid) else {}),
         'a': round(p['sun_altitude_deg'], 1),
         'e': round(p['km_to_edge_of_totality'], 1),
         'k': round(p['km_to_centre_line'], 1),

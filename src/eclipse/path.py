@@ -94,8 +94,12 @@ def lon_window(elements: L.Elements, chosen: list[float] | None = None,
     if max(lons) - min(lons) > 180:
         raise ValueError('the path crosses 180 degrees, so give it a lon_window '
                          'in data/events.json that stops at 180')
-    return (math.floor(min(lons) / step) * step - step,
-            math.ceil(max(lons) / step) * step + step)
+    # Past where the axis leaves the Earth, totality still reaches the ground
+    # at the edge of the shadow, at sunrise and sunset: up to about 75 km in
+    # 2019. Five degrees of margin covers that; empty longitudes are skipped.
+    margin = 5.0
+    return (math.floor(min(lons) / step) * step - margin,
+            math.ceil(max(lons) / step) * step + margin)
 
 
 _CENTERLINE_CACHE: dict[tuple[int, float], float | None] = {}
@@ -276,11 +280,15 @@ def in_outline(lon: float, lat: float, ring: list[list[float]]) -> bool:
 
 def rank(places: list[Place], elements: L.Elements, peak_duration: float,
          track: list[tuple[float, float]] | None = None) -> list[RankedPlace]:
-    """Compute circumstances for every place and keep those inside totality."""
+    """Compute circumstances for every place and keep those inside totality.
+
+    Only with the Sun above the horizon: near sunrise and sunset the shadow
+    also falls on places where it is still night, and nobody sees that.
+    """
     out: list[RankedPlace] = []
     for p in places:
         c = L.compute(p.latitude, p.longitude, p.elevation_m, elements)
-        if not c.in_totality or not c.duration_seconds:
+        if not c.in_totality or not c.duration_seconds or c.sun_altitude_deg < 0:
             continue
         out.append(RankedPlace(
             place=p,
@@ -334,7 +342,8 @@ def outside(places: list[Place], elements: L.Elements, edges: list,
     """Places within range_km of the edge of totality that are not in it.
 
     Inside or outside is decided by the eclipse calculation, not by the drawn
-    outline, which is only sampled every half degree of longitude.
+    outline. A place inside the shadow while it is still night there is in
+    neither list: it sees no eclipse at all.
     """
     out: list[OutsidePlace] = []
     for p in places:

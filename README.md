@@ -90,6 +90,11 @@ and takes about 8 minutes, most of it the centre line solve. It runs without the
 columns empty. Without cloud the event page says no cloud data
 is available yet and leaves cloud out of the list.
 
+`python scripts/refresh_advisories.py` fetches the travel advice again for the
+eclipses still to come without rebuilding anything else, and rewrites the
+files only when the advice has changed. `.github/workflows/advisories.yml`
+runs it every Monday and pushes any change.
+
 ## Adding an event
 
 1. `python scripts/fetch_elements.py <yyyy-mm-dd>` writes

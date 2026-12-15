@@ -12,23 +12,6 @@
  "count": 91,
  "places": [
   {
-   "geonameid": 2170540,
-   "name": "Coonabarabran",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -31.27734,
-   "longitude": 149.27904,
-   "elevation_m": 518,
-   "population": 3350,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.99,
-   "magnitude": 0.99945,
-   "max_eclipse_ut_hours": 3.966614,
-   "sun_altitude_deg": 32.33,
-   "km_to_edge_of_totality": 1.22,
-   "km_to_centre_line": 98.0
-  },
-  {
    "geonameid": 2151485,
    "name": "Robertson",
    "country_code": "AU",
@@ -42,8 +25,8 @@
    "magnitude": 0.99982,
    "max_eclipse_ut_hours": 4.012372,
    "sun_altitude_deg": 28.62,
-   "km_to_edge_of_totality": 1.48,
-   "km_to_centre_line": 94.59
+   "km_to_edge_of_totality": 0.28,
+   "km_to_centre_line": 94.56
   },
   {
    "geonameid": 2181625,
@@ -59,8 +42,8 @@
    "magnitude": 0.99974,
    "max_eclipse_ut_hours": 4.262148,
    "sun_altitude_deg": 10.23,
-   "km_to_edge_of_totality": 2.14,
-   "km_to_centre_line": 86.07
+   "km_to_edge_of_totality": 0.86,
+   "km_to_centre_line": 86.05
   },
   {
    "geonameid": 2174400,
@@ -76,8 +59,25 @@
    "magnitude": 0.99949,
    "max_eclipse_ut_hours": 4.008085,
    "sun_altitude_deg": 28.82,
-   "km_to_edge_of_totality": 2.92,
-   "km_to_centre_line": 95.97
+   "km_to_edge_of_totality": 1.56,
+   "km_to_centre_line": 95.95
+  },
+  {
+   "geonameid": 2170540,
+   "name": "Coonabarabran",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -31.27734,
+   "longitude": 149.27904,
+   "elevation_m": 518,
+   "population": 3350,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.99,
+   "magnitude": 0.99945,
+   "max_eclipse_ut_hours": 3.966614,
+   "sun_altitude_deg": 32.33,
+   "km_to_edge_of_totality": 2.26,
+   "km_to_centre_line": 98.0
   },
   {
    "geonameid": 2171845,
@@ -93,25 +93,8 @@
    "magnitude": 0.99893,
    "max_eclipse_ut_hours": 4.024047,
    "sun_altitude_deg": 29.7,
-   "km_to_edge_of_totality": 3.19,
-   "km_to_centre_line": 98.27
-  },
-  {
-   "geonameid": 6201424,
-   "name": "Gore",
-   "country_code": "NZ",
-   "country": "New Zealand",
-   "latitude": -46.10282,
-   "longitude": 168.94357,
-   "elevation_m": 75,
-   "population": 13050,
-   "timezone": "Pacific/Auckland",
-   "obscuration_percent": 99.966,
-   "magnitude": 0.99878,
-   "max_eclipse_ut_hours": 4.269116,
-   "sun_altitude_deg": 9.09,
-   "km_to_edge_of_totality": 4.64,
-   "km_to_centre_line": 89.28
+   "km_to_edge_of_totality": 3.98,
+   "km_to_centre_line": 98.29
   },
   {
    "geonameid": 2173081,
@@ -127,8 +110,25 @@
    "magnitude": 0.99873,
    "max_eclipse_ut_hours": 4.007895,
    "sun_altitude_deg": 28.8,
-   "km_to_edge_of_totality": 5.75,
-   "km_to_centre_line": 98.78
+   "km_to_edge_of_totality": 4.39,
+   "km_to_centre_line": 98.76
+  },
+  {
+   "geonameid": 6201424,
+   "name": "Gore",
+   "country_code": "NZ",
+   "country": "New Zealand",
+   "latitude": -46.10282,
+   "longitude": 168.94357,
+   "elevation_m": 75,
+   "population": 13050,
+   "timezone": "Pacific/Auckland",
+   "obscuration_percent": 99.966,
+   "magnitude": 0.99878,
+   "max_eclipse_ut_hours": 4.269116,
+   "sun_altitude_deg": 9.09,
+   "km_to_edge_of_totality": 4.6,
+   "km_to_centre_line": 89.27
   },
   {
    "geonameid": 2147072,
@@ -144,8 +144,8 @@
    "magnitude": 0.99785,
    "max_eclipse_ut_hours": 4.030168,
    "sun_altitude_deg": 29.43,
-   "km_to_edge_of_totality": 7.2,
-   "km_to_centre_line": 102.07
+   "km_to_edge_of_totality": 7.91,
+   "km_to_centre_line": 102.09
   },
   {
    "geonameid": 2179454,
@@ -161,25 +161,8 @@
    "magnitude": 0.9976,
    "max_eclipse_ut_hours": 4.299341,
    "sun_altitude_deg": 8.47,
-   "km_to_edge_of_totality": 8.36,
-   "km_to_centre_line": 93.07
-  },
-  {
-   "geonameid": 6215045,
-   "name": "Oamaru",
-   "country_code": "NZ",
-   "country": "New Zealand",
-   "latitude": -45.09758,
-   "longitude": 170.97087,
-   "elevation_m": 12,
-   "population": 13000,
-   "timezone": "Pacific/Auckland",
-   "obscuration_percent": 99.888,
-   "magnitude": 0.99726,
-   "max_eclipse_ut_hours": 4.299727,
-   "sun_altitude_deg": 8.43,
-   "km_to_edge_of_totality": 9.6,
-   "km_to_centre_line": 94.28
+   "km_to_edge_of_totality": 9.02,
+   "km_to_centre_line": 93.1
   },
   {
    "geonameid": 2176053,
@@ -195,25 +178,25 @@
    "magnitude": 0.99744,
    "max_eclipse_ut_hours": 4.015053,
    "sun_altitude_deg": 28.4,
-   "km_to_edge_of_totality": 10.39,
-   "km_to_centre_line": 103.73
+   "km_to_edge_of_totality": 9.58,
+   "km_to_centre_line": 103.72
   },
   {
-   "geonameid": 2163275,
-   "name": "Holmesville",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.91667,
-   "longitude": 151.58333,
-   "elevation_m": 15,
-   "population": 1326,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.88,
-   "magnitude": 0.997,
-   "max_eclipse_ut_hours": 4.029597,
-   "sun_altitude_deg": 29.48,
-   "km_to_edge_of_totality": 10.41,
-   "km_to_centre_line": 105.23
+   "geonameid": 6215045,
+   "name": "Oamaru",
+   "country_code": "NZ",
+   "country": "New Zealand",
+   "latitude": -45.09758,
+   "longitude": 170.97087,
+   "elevation_m": 12,
+   "population": 13000,
+   "timezone": "Pacific/Auckland",
+   "obscuration_percent": 99.888,
+   "magnitude": 0.99726,
+   "max_eclipse_ut_hours": 4.299727,
+   "sun_altitude_deg": 8.43,
+   "km_to_edge_of_totality": 10.25,
+   "km_to_centre_line": 94.31
   },
   {
    "geonameid": 2156777,
@@ -229,25 +212,25 @@
    "magnitude": 0.997,
    "max_eclipse_ut_hours": 4.007159,
    "sun_altitude_deg": 28.78,
-   "km_to_edge_of_totality": 12.27,
-   "km_to_centre_line": 105.25
+   "km_to_edge_of_totality": 10.89,
+   "km_to_centre_line": 105.24
   },
   {
-   "geonameid": 2149475,
-   "name": "Singleton",
+   "geonameid": 2163275,
+   "name": "Holmesville",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -32.56742,
-   "longitude": 151.16603,
-   "elevation_m": 45,
-   "population": 5076,
+   "latitude": -32.91667,
+   "longitude": 151.58333,
+   "elevation_m": 15,
+   "population": 1326,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.828,
-   "magnitude": 0.99617,
-   "max_eclipse_ut_hours": 4.018546,
-   "sun_altitude_deg": 30.04,
-   "km_to_edge_of_totality": 13.11,
-   "km_to_centre_line": 108.65
+   "obscuration_percent": 99.88,
+   "magnitude": 0.997,
+   "max_eclipse_ut_hours": 4.029597,
+   "sun_altitude_deg": 29.48,
+   "km_to_edge_of_totality": 11.05,
+   "km_to_centre_line": 105.25
   },
   {
    "geonameid": 7522198,
@@ -263,8 +246,25 @@
    "magnitude": 0.99659,
    "max_eclipse_ut_hours": 4.01641,
    "sun_altitude_deg": 28.31,
-   "km_to_edge_of_totality": 13.43,
+   "km_to_edge_of_totality": 12.8,
    "km_to_centre_line": 106.87
+  },
+  {
+   "geonameid": 2149475,
+   "name": "Singleton",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.56742,
+   "longitude": 151.16603,
+   "elevation_m": 45,
+   "population": 5076,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.828,
+   "magnitude": 0.99617,
+   "max_eclipse_ut_hours": 4.018546,
+   "sun_altitude_deg": 30.04,
+   "km_to_edge_of_totality": 14.14,
+   "km_to_centre_line": 108.66
   },
   {
    "geonameid": 2143848,
@@ -280,42 +280,8 @@
    "magnitude": 0.99608,
    "max_eclipse_ut_hours": 4.032877,
    "sun_altitude_deg": 29.35,
-   "km_to_edge_of_totality": 13.61,
-   "km_to_centre_line": 108.61
-  },
-  {
-   "geonameid": 11704281,
-   "name": "Singleton Heights",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.5416,
-   "longitude": 151.16089,
-   "elevation_m": 76,
-   "population": 4584,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.796,
-   "magnitude": 0.99567,
-   "max_eclipse_ut_hours": 4.018327,
-   "sun_altitude_deg": 30.07,
-   "km_to_edge_of_totality": 14.92,
-   "km_to_centre_line": 110.49
-  },
-  {
-   "geonameid": 2163669,
-   "name": "Heddon Greta",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.80204,
-   "longitude": 151.51327,
-   "elevation_m": 23,
-   "population": 2025,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.79,
-   "magnitude": 0.9956,
-   "max_eclipse_ut_hours": 4.027547,
-   "sun_altitude_deg": 29.63,
-   "km_to_edge_of_totality": 15.51,
-   "km_to_centre_line": 110.51
+   "km_to_edge_of_totality": 14.46,
+   "km_to_centre_line": 108.62
   },
   {
    "geonameid": 6206745,
@@ -331,8 +297,42 @@
    "magnitude": 0.99588,
    "max_eclipse_ut_hours": 4.267369,
    "sun_altitude_deg": 9.1,
-   "km_to_edge_of_totality": 15.68,
-   "km_to_centre_line": 100.28
+   "km_to_edge_of_totality": 15.64,
+   "km_to_centre_line": 100.26
+  },
+  {
+   "geonameid": 11704281,
+   "name": "Singleton Heights",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.5416,
+   "longitude": 151.16089,
+   "elevation_m": 76,
+   "population": 4584,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.796,
+   "magnitude": 0.99567,
+   "max_eclipse_ut_hours": 4.018327,
+   "sun_altitude_deg": 30.07,
+   "km_to_edge_of_totality": 15.97,
+   "km_to_centre_line": 110.5
+  },
+  {
+   "geonameid": 2163669,
+   "name": "Heddon Greta",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.80204,
+   "longitude": 151.51327,
+   "elevation_m": 23,
+   "population": 2025,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.79,
+   "magnitude": 0.9956,
+   "max_eclipse_ut_hours": 4.027547,
+   "sun_altitude_deg": 29.63,
+   "km_to_edge_of_totality": 16.23,
+   "km_to_centre_line": 110.53
   },
   {
    "geonameid": 2205629,
@@ -348,25 +348,8 @@
    "magnitude": 0.99516,
    "max_eclipse_ut_hours": 4.032518,
    "sun_altitude_deg": 29.4,
-   "km_to_edge_of_totality": 17.03,
-   "km_to_centre_line": 111.99
-  },
-  {
-   "geonameid": 11704401,
-   "name": "Wattle Ponds",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.52026,
-   "longitude": 151.19359,
-   "elevation_m": 112,
-   "population": 1087,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.723,
-   "magnitude": 0.99464,
-   "max_eclipse_ut_hours": 4.019012,
-   "sun_altitude_deg": 30.07,
-   "km_to_edge_of_totality": 18.74,
-   "km_to_centre_line": 114.31
+   "km_to_edge_of_totality": 17.82,
+   "km_to_centre_line": 112.0
   },
   {
    "geonameid": 2164487,
@@ -382,7 +365,7 @@
    "magnitude": 0.99511,
    "max_eclipse_ut_hours": 4.016233,
    "sun_altitude_deg": 28.27,
-   "km_to_edge_of_totality": 18.91,
+   "km_to_edge_of_totality": 18.35,
    "km_to_centre_line": 112.39
   },
   {
@@ -399,42 +382,25 @@
    "magnitude": 0.99509,
    "max_eclipse_ut_hours": 4.016887,
    "sun_altitude_deg": 28.23,
-   "km_to_edge_of_totality": 18.92,
-   "km_to_centre_line": 112.46
+   "km_to_edge_of_totality": 18.43,
+   "km_to_centre_line": 112.45
   },
   {
-   "geonameid": 2156034,
-   "name": "Muswellbrook",
+   "geonameid": 11704401,
+   "name": "Wattle Ponds",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -32.26118,
-   "longitude": 150.89009,
-   "elevation_m": 164,
-   "population": 16000,
+   "latitude": -32.52026,
+   "longitude": 151.19359,
+   "elevation_m": 112,
+   "population": 1087,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.671,
-   "magnitude": 0.99395,
-   "max_eclipse_ut_hours": 4.010768,
-   "sun_altitude_deg": 30.48,
-   "km_to_edge_of_totality": 21.11,
-   "km_to_centre_line": 117.13
-  },
-  {
-   "geonameid": 2155472,
-   "name": "Newcastle",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.92953,
-   "longitude": 151.7801,
-   "elevation_m": 48,
-   "population": 508437,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.673,
-   "magnitude": 0.99399,
-   "max_eclipse_ut_hours": 4.034166,
-   "sun_altitude_deg": 29.35,
-   "km_to_edge_of_totality": 21.28,
-   "km_to_centre_line": 116.32
+   "obscuration_percent": 99.723,
+   "magnitude": 0.99464,
+   "max_eclipse_ut_hours": 4.019012,
+   "sun_altitude_deg": 30.07,
+   "km_to_edge_of_totality": 19.78,
+   "km_to_centre_line": 114.32
   },
   {
    "geonameid": 2174976,
@@ -450,8 +416,8 @@
    "magnitude": 0.99444,
    "max_eclipse_ut_hours": 4.013327,
    "sun_altitude_deg": 28.39,
-   "km_to_edge_of_totality": 21.65,
-   "km_to_centre_line": 114.95
+   "km_to_edge_of_totality": 20.84,
+   "km_to_centre_line": 114.94
   },
   {
    "geonameid": 2184943,
@@ -467,8 +433,8 @@
    "magnitude": 0.99443,
    "max_eclipse_ut_hours": 4.270083,
    "sun_altitude_deg": 8.5,
-   "km_to_edge_of_totality": 22.7,
-   "km_to_centre_line": 105.57
+   "km_to_edge_of_totality": 21.22,
+   "km_to_centre_line": 105.55
   },
   {
    "geonameid": 2172688,
@@ -484,42 +450,42 @@
    "magnitude": 0.99418,
    "max_eclipse_ut_hours": 4.012087,
    "sun_altitude_deg": 28.44,
-   "km_to_edge_of_totality": 22.7,
-   "km_to_centre_line": 115.93
+   "km_to_edge_of_totality": 21.79,
+   "km_to_centre_line": 115.92
   },
   {
-   "geonameid": 2159045,
-   "name": "Maitland",
+   "geonameid": 2155472,
+   "name": "Newcastle",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -32.73308,
-   "longitude": 151.5574,
-   "elevation_m": 16,
-   "population": 89597,
+   "latitude": -32.92953,
+   "longitude": 151.7801,
+   "elevation_m": 48,
+   "population": 508437,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.619,
-   "magnitude": 0.99329,
-   "max_eclipse_ut_hours": 4.028295,
-   "sun_altitude_deg": 29.66,
-   "km_to_edge_of_totality": 23.97,
-   "km_to_centre_line": 119.03
+   "obscuration_percent": 99.673,
+   "magnitude": 0.99399,
+   "max_eclipse_ut_hours": 4.034166,
+   "sun_altitude_deg": 29.35,
+   "km_to_edge_of_totality": 22.16,
+   "km_to_centre_line": 116.33
   },
   {
-   "geonameid": 2176096,
-   "name": "Beresfield",
+   "geonameid": 2156034,
+   "name": "Muswellbrook",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -32.8,
-   "longitude": 151.65,
-   "elevation_m": 20,
-   "population": 3102,
+   "latitude": -32.26118,
+   "longitude": 150.89009,
+   "elevation_m": 164,
+   "population": 16000,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.615,
-   "magnitude": 0.99324,
-   "max_eclipse_ut_hours": 4.030688,
-   "sun_altitude_deg": 29.54,
-   "km_to_edge_of_totality": 24.25,
-   "km_to_centre_line": 119.14
+   "obscuration_percent": 99.671,
+   "magnitude": 0.99395,
+   "max_eclipse_ut_hours": 4.010768,
+   "sun_altitude_deg": 30.48,
+   "km_to_edge_of_totality": 22.37,
+   "km_to_centre_line": 117.13
   },
   {
    "geonameid": 2142889,
@@ -535,42 +501,8 @@
    "magnitude": 0.99369,
    "max_eclipse_ut_hours": 4.013965,
    "sun_altitude_deg": 28.33,
-   "km_to_edge_of_totality": 24.36,
+   "km_to_edge_of_totality": 23.65,
    "km_to_centre_line": 117.71
-  },
-  {
-   "geonameid": 2154787,
-   "name": "Nowra",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -34.88422,
-   "longitude": 150.60036,
-   "elevation_m": 30,
-   "population": 9598,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.635,
-   "magnitude": 0.9935,
-   "max_eclipse_ut_hours": 4.013174,
-   "sun_altitude_deg": 28.36,
-   "km_to_edge_of_totality": 25.12,
-   "km_to_centre_line": 118.43
-  },
-  {
-   "geonameid": 2147312,
-   "name": "Tarro",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.8,
-   "longitude": 151.66667,
-   "elevation_m": 0,
-   "population": 1636,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.592,
-   "magnitude": 0.99296,
-   "max_eclipse_ut_hours": 4.031065,
-   "sun_altitude_deg": 29.53,
-   "km_to_edge_of_totality": 25.29,
-   "km_to_centre_line": 120.17
   },
   {
    "geonameid": 2173306,
@@ -586,25 +518,76 @@
    "magnitude": 0.99351,
    "max_eclipse_ut_hours": 4.005707,
    "sun_altitude_deg": 28.73,
-   "km_to_edge_of_totality": 25.38,
-   "km_to_centre_line": 118.28
+   "km_to_edge_of_totality": 23.98,
+   "km_to_centre_line": 118.26
   },
   {
-   "geonameid": 13632009,
-   "name": "Chisholm",
+   "geonameid": 2154787,
+   "name": "Nowra",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -32.75906,
-   "longitude": 151.63459,
-   "elevation_m": 13,
-   "population": 4577,
+   "latitude": -34.88422,
+   "longitude": 150.60036,
+   "elevation_m": 30,
+   "population": 9598,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.561,
-   "magnitude": 0.99258,
-   "max_eclipse_ut_hours": 4.030174,
-   "sun_altitude_deg": 29.59,
-   "km_to_edge_of_totality": 26.67,
-   "km_to_centre_line": 121.62
+   "obscuration_percent": 99.635,
+   "magnitude": 0.9935,
+   "max_eclipse_ut_hours": 4.013174,
+   "sun_altitude_deg": 28.36,
+   "km_to_edge_of_totality": 24.34,
+   "km_to_centre_line": 118.42
+  },
+  {
+   "geonameid": 2159045,
+   "name": "Maitland",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.73308,
+   "longitude": 151.5574,
+   "elevation_m": 16,
+   "population": 89597,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.619,
+   "magnitude": 0.99329,
+   "max_eclipse_ut_hours": 4.028295,
+   "sun_altitude_deg": 29.66,
+   "km_to_edge_of_totality": 24.71,
+   "km_to_centre_line": 119.05
+  },
+  {
+   "geonameid": 2176096,
+   "name": "Beresfield",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.8,
+   "longitude": 151.65,
+   "elevation_m": 20,
+   "population": 3102,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.615,
+   "magnitude": 0.99324,
+   "max_eclipse_ut_hours": 4.030688,
+   "sun_altitude_deg": 29.54,
+   "km_to_edge_of_totality": 24.89,
+   "km_to_centre_line": 119.16
+  },
+  {
+   "geonameid": 2147312,
+   "name": "Tarro",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.8,
+   "longitude": 151.66667,
+   "elevation_m": 0,
+   "population": 1636,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.592,
+   "magnitude": 0.99296,
+   "max_eclipse_ut_hours": 4.031065,
+   "sun_altitude_deg": 29.53,
+   "km_to_edge_of_totality": 25.92,
+   "km_to_centre_line": 120.19
   },
   {
    "geonameid": 8219742,
@@ -620,8 +603,25 @@
    "magnitude": 0.993,
    "max_eclipse_ut_hours": 4.016259,
    "sun_altitude_deg": 28.19,
-   "km_to_edge_of_totality": 26.68,
-   "km_to_centre_line": 120.24
+   "km_to_edge_of_totality": 26.25,
+   "km_to_centre_line": 120.23
+  },
+  {
+   "geonameid": 13632009,
+   "name": "Chisholm",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.75906,
+   "longitude": 151.63459,
+   "elevation_m": 13,
+   "population": 4577,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.561,
+   "magnitude": 0.99258,
+   "max_eclipse_ut_hours": 4.030174,
+   "sun_altitude_deg": 29.59,
+   "km_to_edge_of_totality": 27.34,
+   "km_to_centre_line": 121.65
   },
   {
    "geonameid": 2152033,
@@ -637,42 +637,8 @@
    "magnitude": 0.9923,
    "max_eclipse_ut_hours": 4.029665,
    "sun_altitude_deg": 29.62,
-   "km_to_edge_of_totality": 27.67,
-   "km_to_centre_line": 122.67
-  },
-  {
-   "geonameid": 2205622,
-   "name": "Morpeth",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.73333,
-   "longitude": 151.63333,
-   "elevation_m": 2,
-   "population": 1380,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.514,
-   "magnitude": 0.99201,
-   "max_eclipse_ut_hours": 4.030042,
-   "sun_altitude_deg": 29.61,
-   "km_to_edge_of_totality": 28.71,
-   "km_to_centre_line": 123.7
-  },
-  {
-   "geonameid": 2178364,
-   "name": "Aberdeen",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.16588,
-   "longitude": 150.89003,
-   "elevation_m": 179,
-   "population": 2021,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.496,
-   "magnitude": 0.9918,
-   "max_eclipse_ut_hours": 4.010339,
-   "sun_altitude_deg": 30.56,
-   "km_to_edge_of_totality": 29.0,
-   "km_to_centre_line": 125.12
+   "km_to_edge_of_totality": 28.37,
+   "km_to_centre_line": 122.7
   },
   {
    "geonameid": 2153778,
@@ -688,25 +654,25 @@
    "magnitude": 0.99217,
    "max_eclipse_ut_hours": 3.948572,
    "sun_altitude_deg": 31.28,
-   "km_to_edge_of_totality": 29.93,
-   "km_to_centre_line": 124.96
+   "km_to_edge_of_totality": 29.24,
+   "km_to_centre_line": 124.95
   },
   {
-   "geonameid": 2145049,
-   "name": "Walgett",
+   "geonameid": 2205622,
+   "name": "Morpeth",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -30.02461,
-   "longitude": 148.11566,
-   "elevation_m": 135,
-   "population": 2113,
+   "latitude": -32.73333,
+   "longitude": 151.63333,
+   "elevation_m": 2,
+   "population": 1380,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.479,
-   "magnitude": 0.99155,
-   "max_eclipse_ut_hours": 3.928608,
-   "sun_altitude_deg": 34.15,
-   "km_to_edge_of_totality": 30.36,
-   "km_to_centre_line": 128.07
+   "obscuration_percent": 99.514,
+   "magnitude": 0.99201,
+   "max_eclipse_ut_hours": 4.030042,
+   "sun_altitude_deg": 29.61,
+   "km_to_edge_of_totality": 29.4,
+   "km_to_centre_line": 123.73
   },
   {
    "geonameid": 11704392,
@@ -722,25 +688,42 @@
    "magnitude": 0.99207,
    "max_eclipse_ut_hours": 4.01266,
    "sun_altitude_deg": 28.34,
-   "km_to_edge_of_totality": 30.45,
+   "km_to_edge_of_totality": 29.71,
    "km_to_centre_line": 123.76
   },
   {
-   "geonameid": 2169728,
-   "name": "Cunnamulla",
+   "geonameid": 2178364,
+   "name": "Aberdeen",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -28.06766,
-   "longitude": 145.68439,
-   "elevation_m": 193,
-   "population": 1235,
-   "timezone": "Australia/Brisbane",
-   "obscuration_percent": 99.419,
-   "magnitude": 0.99083,
-   "max_eclipse_ut_hours": 3.845712,
-   "sun_altitude_deg": 37.37,
-   "km_to_edge_of_totality": 32.94,
-   "km_to_centre_line": 132.83
+   "latitude": -32.16588,
+   "longitude": 150.89003,
+   "elevation_m": 179,
+   "population": 2021,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.496,
+   "magnitude": 0.9918,
+   "max_eclipse_ut_hours": 4.010339,
+   "sun_altitude_deg": 30.56,
+   "km_to_edge_of_totality": 30.28,
+   "km_to_centre_line": 125.12
+  },
+  {
+   "geonameid": 2145049,
+   "name": "Walgett",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -30.02461,
+   "longitude": 148.11566,
+   "elevation_m": 135,
+   "population": 2113,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.479,
+   "magnitude": 0.99155,
+   "max_eclipse_ut_hours": 3.928608,
+   "sun_altitude_deg": 34.15,
+   "km_to_edge_of_totality": 31.26,
+   "km_to_centre_line": 128.1
   },
   {
    "geonameid": 2172453,
@@ -756,8 +739,25 @@
    "magnitude": 0.99093,
    "max_eclipse_ut_hours": 3.962627,
    "sun_altitude_deg": 30.62,
-   "km_to_edge_of_totality": 34.31,
-   "km_to_centre_line": 129.25
+   "km_to_edge_of_totality": 33.9,
+   "km_to_centre_line": 129.23
+  },
+  {
+   "geonameid": 2169728,
+   "name": "Cunnamulla",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -28.06766,
+   "longitude": 145.68439,
+   "elevation_m": 193,
+   "population": 1235,
+   "timezone": "Australia/Brisbane",
+   "obscuration_percent": 99.419,
+   "magnitude": 0.99083,
+   "max_eclipse_ut_hours": 3.845712,
+   "sun_altitude_deg": 37.37,
+   "km_to_edge_of_totality": 34.1,
+   "km_to_centre_line": 132.84
   },
   {
    "geonameid": 6943962,
@@ -773,8 +773,8 @@
    "magnitude": 0.99065,
    "max_eclipse_ut_hours": 4.01533,
    "sun_altitude_deg": 28.16,
-   "km_to_edge_of_totality": 35.48,
-   "km_to_centre_line": 129.04
+   "km_to_edge_of_totality": 35.09,
+   "km_to_centre_line": 129.03
   },
   {
    "geonameid": 2206968,
@@ -790,25 +790,8 @@
    "magnitude": 0.99027,
    "max_eclipse_ut_hours": 4.262041,
    "sun_altitude_deg": 9.42,
-   "km_to_edge_of_totality": 37.05,
-   "km_to_centre_line": 121.71
-  },
-  {
-   "geonameid": 2150096,
-   "name": "Scone",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.05014,
-   "longitude": 150.86893,
-   "elevation_m": 216,
-   "population": 5613,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 99.297,
-   "magnitude": 0.98955,
-   "max_eclipse_ut_hours": 4.009316,
-   "sun_altitude_deg": 30.68,
-   "km_to_edge_of_totality": 37.27,
-   "km_to_centre_line": 133.49
+   "km_to_edge_of_totality": 37.02,
+   "km_to_centre_line": 121.69
   },
   {
    "geonameid": 8219809,
@@ -824,8 +807,25 @@
    "magnitude": 0.98982,
    "max_eclipse_ut_hours": 4.014706,
    "sun_altitude_deg": 28.16,
-   "km_to_edge_of_totality": 38.61,
-   "km_to_centre_line": 132.15
+   "km_to_edge_of_totality": 38.2,
+   "km_to_centre_line": 132.14
+  },
+  {
+   "geonameid": 2150096,
+   "name": "Scone",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.05014,
+   "longitude": 150.86893,
+   "elevation_m": 216,
+   "population": 5613,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 99.297,
+   "magnitude": 0.98955,
+   "max_eclipse_ut_hours": 4.009316,
+   "sun_altitude_deg": 30.68,
+   "km_to_edge_of_totality": 38.59,
+   "km_to_centre_line": 133.5
   },
   {
    "geonameid": 2146433,
@@ -841,7 +841,7 @@
    "magnitude": 0.98957,
    "max_eclipse_ut_hours": 4.013276,
    "sun_altitude_deg": 28.22,
-   "km_to_edge_of_totality": 39.65,
+   "km_to_edge_of_totality": 39.11,
    "km_to_centre_line": 133.08
   },
   {
@@ -858,8 +858,8 @@
    "magnitude": 0.98909,
    "max_eclipse_ut_hours": 4.014312,
    "sun_altitude_deg": 28.16,
-   "km_to_edge_of_totality": 41.33,
-   "km_to_centre_line": 134.86
+   "km_to_edge_of_totality": 40.93,
+   "km_to_centre_line": 134.85
   },
   {
    "geonameid": 7522197,
@@ -875,8 +875,8 @@
    "magnitude": 0.98893,
    "max_eclipse_ut_hours": 4.013623,
    "sun_altitude_deg": 28.18,
-   "km_to_edge_of_totality": 41.99,
-   "km_to_centre_line": 135.47
+   "km_to_edge_of_totality": 41.53,
+   "km_to_centre_line": 135.46
   },
   {
    "geonameid": 2171216,
@@ -892,25 +892,8 @@
    "magnitude": 0.98878,
    "max_eclipse_ut_hours": 3.87773,
    "sun_altitude_deg": 34.05,
-   "km_to_edge_of_totality": 43.37,
-   "km_to_centre_line": 139.54
-  },
-  {
-   "geonameid": 6209526,
-   "name": "Twizel",
-   "country_code": "NZ",
-   "country": "New Zealand",
-   "latitude": -44.25842,
-   "longitude": 170.10063,
-   "elevation_m": 466,
-   "population": 1780,
-   "timezone": "Pacific/Auckland",
-   "obscuration_percent": 99.114,
-   "magnitude": 0.98799,
-   "max_eclipse_ut_hours": 4.298596,
-   "sun_altitude_deg": 9.46,
-   "km_to_edge_of_totality": 44.44,
-   "km_to_centre_line": 129.7
+   "km_to_edge_of_totality": 42.17,
+   "km_to_centre_line": 139.53
   },
   {
    "geonameid": 8219723,
@@ -926,25 +909,25 @@
    "magnitude": 0.98828,
    "max_eclipse_ut_hours": 4.012638,
    "sun_altitude_deg": 28.21,
-   "km_to_edge_of_totality": 44.51,
+   "km_to_edge_of_totality": 43.98,
    "km_to_centre_line": 137.93
   },
   {
-   "geonameid": 6214808,
-   "name": "Waimate",
+   "geonameid": 6209526,
+   "name": "Twizel",
    "country_code": "NZ",
    "country": "New Zealand",
-   "latitude": -44.72836,
-   "longitude": 171.05009,
-   "elevation_m": 61,
-   "population": 3650,
+   "latitude": -44.25842,
+   "longitude": 170.10063,
+   "elevation_m": 466,
+   "population": 1780,
    "timezone": "Pacific/Auckland",
-   "obscuration_percent": 99.052,
-   "magnitude": 0.98739,
-   "max_eclipse_ut_hours": 4.303972,
-   "sun_altitude_deg": 8.59,
-   "km_to_edge_of_totality": 46.45,
-   "km_to_centre_line": 131.45
+   "obscuration_percent": 99.114,
+   "magnitude": 0.98799,
+   "max_eclipse_ut_hours": 4.298596,
+   "sun_altitude_deg": 9.46,
+   "km_to_edge_of_totality": 45.06,
+   "km_to_centre_line": 129.71
   },
   {
    "geonameid": 2158574,
@@ -960,8 +943,25 @@
    "magnitude": 0.98773,
    "max_eclipse_ut_hours": 3.999145,
    "sun_altitude_deg": 28.85,
-   "km_to_edge_of_totality": 46.96,
+   "km_to_edge_of_totality": 45.73,
    "km_to_centre_line": 140.02
+  },
+  {
+   "geonameid": 6214808,
+   "name": "Waimate",
+   "country_code": "NZ",
+   "country": "New Zealand",
+   "latitude": -44.72836,
+   "longitude": 171.05009,
+   "elevation_m": 61,
+   "population": 3650,
+   "timezone": "Pacific/Auckland",
+   "obscuration_percent": 99.052,
+   "magnitude": 0.98739,
+   "max_eclipse_ut_hours": 4.303972,
+   "sun_altitude_deg": 8.59,
+   "km_to_edge_of_totality": 47.18,
+   "km_to_centre_line": 131.46
   },
   {
    "geonameid": 8310759,
@@ -977,8 +977,8 @@
    "magnitude": 0.98726,
    "max_eclipse_ut_hours": 4.013484,
    "sun_altitude_deg": 28.13,
-   "km_to_edge_of_totality": 48.2,
-   "km_to_centre_line": 141.73
+   "km_to_edge_of_totality": 47.82,
+   "km_to_centre_line": 141.72
   },
   {
    "geonameid": 2171465,
@@ -994,8 +994,8 @@
    "magnitude": 0.98619,
    "max_eclipse_ut_hours": 4.032778,
    "sun_altitude_deg": 29.65,
-   "km_to_edge_of_totality": 50.12,
-   "km_to_centre_line": 145.19
+   "km_to_edge_of_totality": 50.82,
+   "km_to_centre_line": 145.22
   },
   {
    "geonameid": 2170139,
@@ -1011,8 +1011,8 @@
    "magnitude": 0.98549,
    "max_eclipse_ut_hours": 3.964533,
    "sun_altitude_deg": 30.36,
-   "km_to_edge_of_totality": 54.95,
-   "km_to_centre_line": 149.55
+   "km_to_edge_of_totality": 54.39,
+   "km_to_centre_line": 149.52
   },
   {
    "geonameid": 2180255,
@@ -1028,42 +1028,8 @@
    "magnitude": 0.98486,
    "max_eclipse_ut_hours": 4.259736,
    "sun_altitude_deg": 9.28,
-   "km_to_edge_of_totality": 57.72,
+   "km_to_edge_of_totality": 57.66,
    "km_to_centre_line": 142.19
-  },
-  {
-   "geonameid": 2189529,
-   "name": "Invercargill",
-   "country_code": "NZ",
-   "country": "New Zealand",
-   "latitude": -46.4,
-   "longitude": 168.35,
-   "elevation_m": 6,
-   "population": 58000,
-   "timezone": "Pacific/Auckland",
-   "obscuration_percent": 98.776,
-   "magnitude": 0.98467,
-   "max_eclipse_ut_hours": 4.259753,
-   "sun_altitude_deg": 9.26,
-   "km_to_edge_of_totality": 58.42,
-   "km_to_centre_line": 142.88
-  },
-  {
-   "geonameid": 2156058,
-   "name": "Murrurundi",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -31.76422,
-   "longitude": 150.83575,
-   "elevation_m": 469,
-   "population": 1031,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 98.721,
-   "magnitude": 0.98367,
-   "max_eclipse_ut_hours": 4.007231,
-   "sun_altitude_deg": 30.95,
-   "km_to_edge_of_totality": 58.94,
-   "km_to_centre_line": 155.39
   },
   {
    "geonameid": 2169928,
@@ -1079,25 +1045,25 @@
    "magnitude": 0.98442,
    "max_eclipse_ut_hours": 3.985717,
    "sun_altitude_deg": 29.37,
-   "km_to_edge_of_totality": 58.95,
-   "km_to_centre_line": 152.64
+   "km_to_edge_of_totality": 58.07,
+   "km_to_centre_line": 152.63
   },
   {
-   "geonameid": 8310703,
-   "name": "Fingal Bay",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.74969,
-   "longitude": 152.17104,
-   "elevation_m": 17,
-   "population": 1636,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 98.68,
-   "magnitude": 0.98331,
-   "max_eclipse_ut_hours": 4.04239,
-   "sun_altitude_deg": 29.26,
-   "km_to_edge_of_totality": 60.27,
-   "km_to_centre_line": 155.58
+   "geonameid": 2189529,
+   "name": "Invercargill",
+   "country_code": "NZ",
+   "country": "New Zealand",
+   "latitude": -46.4,
+   "longitude": 168.35,
+   "elevation_m": 6,
+   "population": 58000,
+   "timezone": "Pacific/Auckland",
+   "obscuration_percent": 98.776,
+   "magnitude": 0.98467,
+   "max_eclipse_ut_hours": 4.259753,
+   "sun_altitude_deg": 9.26,
+   "km_to_edge_of_totality": 58.37,
+   "km_to_centre_line": 142.88
   },
   {
    "geonameid": 2166368,
@@ -1113,25 +1079,42 @@
    "magnitude": 0.984,
    "max_eclipse_ut_hours": 3.945446,
    "sun_altitude_deg": 31.15,
-   "km_to_edge_of_totality": 60.74,
-   "km_to_centre_line": 155.65
+   "km_to_edge_of_totality": 60.06,
+   "km_to_centre_line": 155.64
   },
   {
-   "geonameid": 2168112,
-   "name": "Dungog",
+   "geonameid": 2156058,
+   "name": "Murrurundi",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -32.40431,
-   "longitude": 151.75192,
-   "elevation_m": 63,
-   "population": 1978,
+   "latitude": -31.76422,
+   "longitude": 150.83575,
+   "elevation_m": 469,
+   "population": 1031,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 98.601,
-   "magnitude": 0.98254,
-   "max_eclipse_ut_hours": 4.031473,
-   "sun_altitude_deg": 29.82,
-   "km_to_edge_of_totality": 63.4,
-   "km_to_centre_line": 158.73
+   "obscuration_percent": 98.721,
+   "magnitude": 0.98367,
+   "max_eclipse_ut_hours": 4.007231,
+   "sun_altitude_deg": 30.95,
+   "km_to_edge_of_totality": 60.31,
+   "km_to_centre_line": 155.42
+  },
+  {
+   "geonameid": 8310703,
+   "name": "Fingal Bay",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.74969,
+   "longitude": 152.17104,
+   "elevation_m": 17,
+   "population": 1636,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 98.68,
+   "magnitude": 0.98331,
+   "max_eclipse_ut_hours": 4.04239,
+   "sun_altitude_deg": 29.26,
+   "km_to_edge_of_totality": 61.38,
+   "km_to_centre_line": 155.59
   },
   {
    "geonameid": 2185302,
@@ -1147,8 +1130,8 @@
    "magnitude": 0.9833,
    "max_eclipse_ut_hours": 4.258879,
    "sun_altitude_deg": 9.27,
-   "km_to_edge_of_totality": 63.67,
-   "km_to_centre_line": 148.12
+   "km_to_edge_of_totality": 63.62,
+   "km_to_centre_line": 148.11
   },
   {
    "geonameid": 2193657,
@@ -1164,8 +1147,42 @@
    "magnitude": 0.98315,
    "max_eclipse_ut_hours": 4.259286,
    "sun_altitude_deg": 9.19,
-   "km_to_edge_of_totality": 64.24,
-   "km_to_centre_line": 148.66
+   "km_to_edge_of_totality": 64.2,
+   "km_to_centre_line": 148.65
+  },
+  {
+   "geonameid": 2168112,
+   "name": "Dungog",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.40431,
+   "longitude": 151.75192,
+   "elevation_m": 63,
+   "population": 1978,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 98.601,
+   "magnitude": 0.98254,
+   "max_eclipse_ut_hours": 4.031473,
+   "sun_altitude_deg": 29.82,
+   "km_to_edge_of_totality": 64.23,
+   "km_to_centre_line": 158.74
+  },
+  {
+   "geonameid": 2164837,
+   "name": "Goulburn",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -34.75155,
+   "longitude": 149.72086,
+   "elevation_m": 642,
+   "population": 24565,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 98.552,
+   "magnitude": 0.9821,
+   "max_eclipse_ut_hours": 3.992471,
+   "sun_altitude_deg": 28.98,
+   "km_to_edge_of_totality": 66.9,
+   "km_to_centre_line": 161.22
   },
   {
    "geonameid": 2147234,
@@ -1181,7 +1198,7 @@
    "magnitude": 0.98164,
    "max_eclipse_ut_hours": 4.04168,
    "sun_altitude_deg": 29.35,
-   "km_to_edge_of_totality": 66.54,
+   "km_to_edge_of_totality": 67.53,
    "km_to_centre_line": 161.81
   },
   {
@@ -1198,25 +1215,8 @@
    "magnitude": 0.98132,
    "max_eclipse_ut_hours": 4.042246,
    "sun_altitude_deg": 29.33,
-   "km_to_edge_of_totality": 67.67,
-   "km_to_centre_line": 162.96
-  },
-  {
-   "geonameid": 2164837,
-   "name": "Goulburn",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -34.75155,
-   "longitude": 149.72086,
-   "elevation_m": 642,
-   "population": 24565,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 98.552,
-   "magnitude": 0.9821,
-   "max_eclipse_ut_hours": 3.992471,
-   "sun_altitude_deg": 28.98,
-   "km_to_edge_of_totality": 67.95,
-   "km_to_centre_line": 161.23
+   "km_to_edge_of_totality": 68.7,
+   "km_to_centre_line": 162.97
   },
   {
    "geonameid": 7290062,
@@ -1232,8 +1232,8 @@
    "magnitude": 0.98163,
    "max_eclipse_ut_hours": 4.01128,
    "sun_altitude_deg": 28.05,
-   "km_to_edge_of_totality": 69.25,
-   "km_to_centre_line": 162.8
+   "km_to_edge_of_totality": 68.98,
+   "km_to_centre_line": 162.78
   },
   {
    "geonameid": 2206957,
@@ -1249,25 +1249,8 @@
    "magnitude": 0.98179,
    "max_eclipse_ut_hours": 4.256585,
    "sun_altitude_deg": 9.49,
-   "km_to_edge_of_totality": 69.39,
-   "km_to_centre_line": 153.96
-  },
-  {
-   "geonameid": 11704313,
-   "name": "Mollymook",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -35.34107,
-   "longitude": 150.46952,
-   "elevation_m": 35,
-   "population": 1083,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 98.47,
-   "magnitude": 0.98134,
-   "max_eclipse_ut_hours": 4.011255,
-   "sun_altitude_deg": 28.04,
-   "km_to_edge_of_totality": 70.31,
-   "km_to_centre_line": 163.86
+   "km_to_edge_of_totality": 69.37,
+   "km_to_centre_line": 153.93
   },
   {
    "geonameid": 2157601,
@@ -1283,25 +1266,25 @@
    "magnitude": 0.98134,
    "max_eclipse_ut_hours": 4.010443,
    "sun_altitude_deg": 28.08,
-   "km_to_edge_of_totality": 70.38,
-   "km_to_centre_line": 163.87
+   "km_to_edge_of_totality": 70.05,
+   "km_to_centre_line": 163.86
   },
   {
-   "geonameid": 2152240,
-   "name": "Quirindi",
+   "geonameid": 11704313,
+   "name": "Mollymook",
    "country_code": "AU",
    "country": "Australia",
-   "latitude": -31.50763,
-   "longitude": 150.67902,
-   "elevation_m": 403,
-   "population": 3360,
+   "latitude": -35.34107,
+   "longitude": 150.46952,
+   "elevation_m": 35,
+   "population": 1083,
    "timezone": "Australia/Sydney",
-   "obscuration_percent": 98.39,
-   "magnitude": 0.98053,
-   "max_eclipse_ut_hours": 4.002174,
-   "sun_altitude_deg": 31.27,
-   "km_to_edge_of_totality": 70.42,
-   "km_to_centre_line": 167.13
+   "obscuration_percent": 98.47,
+   "magnitude": 0.98134,
+   "max_eclipse_ut_hours": 4.011255,
+   "sun_altitude_deg": 28.04,
+   "km_to_edge_of_totality": 70.06,
+   "km_to_centre_line": 163.85
   },
   {
    "geonameid": 2145554,
@@ -1317,8 +1300,25 @@
    "magnitude": 0.981,
    "max_eclipse_ut_hours": 4.011362,
    "sun_altitude_deg": 28.02,
-   "km_to_edge_of_totality": 71.6,
-   "km_to_centre_line": 165.16
+   "km_to_edge_of_totality": 71.36,
+   "km_to_centre_line": 165.14
+  },
+  {
+   "geonameid": 2152240,
+   "name": "Quirindi",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -31.50763,
+   "longitude": 150.67902,
+   "elevation_m": 403,
+   "population": 3360,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 98.39,
+   "magnitude": 0.98053,
+   "max_eclipse_ut_hours": 4.002174,
+   "sun_altitude_deg": 31.27,
+   "km_to_edge_of_totality": 71.81,
+   "km_to_centre_line": 167.13
   },
   {
    "geonameid": 2160232,
@@ -1334,8 +1334,8 @@
    "magnitude": 0.98055,
    "max_eclipse_ut_hours": 3.920584,
    "sun_altitude_deg": 34.78,
-   "km_to_edge_of_totality": 71.7,
-   "km_to_centre_line": 169.06
+   "km_to_edge_of_totality": 71.83,
+   "km_to_centre_line": 169.08
   },
   {
    "geonameid": 7290269,
@@ -1351,8 +1351,8 @@
    "magnitude": 0.98002,
    "max_eclipse_ut_hours": 4.010889,
    "sun_altitude_deg": 28.01,
-   "km_to_edge_of_totality": 75.3,
-   "km_to_centre_line": 168.85
+   "km_to_edge_of_totality": 75.07,
+   "km_to_centre_line": 168.83
   },
   {
    "geonameid": 2206939,
@@ -1368,25 +1368,8 @@
    "magnitude": 0.97985,
    "max_eclipse_ut_hours": 4.257581,
    "sun_altitude_deg": 9.15,
-   "km_to_edge_of_totality": 76.84,
-   "km_to_centre_line": 161.2
-  },
-  {
-   "geonameid": 2144082,
-   "name": "Werris Creek",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -31.34908,
-   "longitude": 150.6487,
-   "elevation_m": 389,
-   "population": 1530,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 98.055,
-   "magnitude": 0.97745,
-   "max_eclipse_ut_hours": 4.000614,
-   "sun_altitude_deg": 31.43,
-   "km_to_edge_of_totality": 81.73,
-   "km_to_centre_line": 178.53
+   "km_to_edge_of_totality": 76.8,
+   "km_to_centre_line": 161.19
   },
   {
    "geonameid": 2070176,
@@ -1402,8 +1385,25 @@
    "magnitude": 0.98005,
    "max_eclipse_ut_hours": 3.024227,
    "sun_altitude_deg": 50.68,
-   "km_to_edge_of_totality": 83.2,
-   "km_to_centre_line": 196.41
+   "km_to_edge_of_totality": 82.21,
+   "km_to_centre_line": 196.48
+  },
+  {
+   "geonameid": 2144082,
+   "name": "Werris Creek",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -31.34908,
+   "longitude": 150.6487,
+   "elevation_m": 389,
+   "population": 1530,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 98.055,
+   "magnitude": 0.97745,
+   "max_eclipse_ut_hours": 4.000614,
+   "sun_altitude_deg": 31.43,
+   "km_to_edge_of_totality": 83.12,
+   "km_to_centre_line": 178.54
   },
   {
    "geonameid": 2181133,
@@ -1419,7 +1419,7 @@
    "magnitude": 0.9768,
    "max_eclipse_ut_hours": 4.309006,
    "sun_altitude_deg": 8.65,
-   "km_to_edge_of_totality": 85.88,
+   "km_to_edge_of_totality": 86.63,
    "km_to_centre_line": 171.09
   },
   {
@@ -1436,25 +1436,8 @@
    "magnitude": 0.97581,
    "max_eclipse_ut_hours": 3.989083,
    "sun_altitude_deg": 32.0,
-   "km_to_edge_of_totality": 87.84,
+   "km_to_edge_of_totality": 89.12,
    "km_to_centre_line": 184.86
-  },
-  {
-   "geonameid": 2179624,
-   "name": "Washdyke",
-   "country_code": "NZ",
-   "country": "New Zealand",
-   "latitude": -44.35,
-   "longitude": 171.23333,
-   "elevation_m": 9,
-   "population": 1200,
-   "timezone": "Pacific/Auckland",
-   "obscuration_percent": 97.812,
-   "magnitude": 0.97592,
-   "max_eclipse_ut_hours": 4.309222,
-   "sun_altitude_deg": 8.69,
-   "km_to_edge_of_totality": 89.15,
-   "km_to_centre_line": 174.4
   },
   {
    "geonameid": 2170841,
@@ -1470,42 +1453,25 @@
    "magnitude": 0.97627,
    "max_eclipse_ut_hours": 3.922147,
    "sun_altitude_deg": 31.88,
-   "km_to_edge_of_totality": 90.08,
+   "km_to_edge_of_totality": 89.32,
    "km_to_centre_line": 185.26
   },
   {
-   "geonameid": 2173557,
-   "name": "Bulahdelah",
-   "country_code": "AU",
-   "country": "Australia",
-   "latitude": -32.40698,
-   "longitude": 152.21185,
-   "elevation_m": 13,
-   "population": 1480,
-   "timezone": "Australia/Sydney",
-   "obscuration_percent": 97.754,
-   "magnitude": 0.9748,
-   "max_eclipse_ut_hours": 4.041998,
-   "sun_altitude_deg": 29.53,
-   "km_to_edge_of_totality": 91.84,
-   "km_to_centre_line": 187.02
-  },
-  {
-   "geonameid": 2184512,
-   "name": "Pleasant Point",
+   "geonameid": 2179624,
+   "name": "Washdyke",
    "country_code": "NZ",
    "country": "New Zealand",
-   "latitude": -44.26667,
-   "longitude": 171.13333,
-   "elevation_m": 89,
-   "population": 1470,
+   "latitude": -44.35,
+   "longitude": 171.23333,
+   "elevation_m": 9,
+   "population": 1200,
    "timezone": "Pacific/Auckland",
-   "obscuration_percent": 97.725,
-   "magnitude": 0.97515,
-   "max_eclipse_ut_hours": 4.308991,
-   "sun_altitude_deg": 8.8,
-   "km_to_edge_of_totality": 92.01,
-   "km_to_centre_line": 177.32
+   "obscuration_percent": 97.812,
+   "magnitude": 0.97592,
+   "max_eclipse_ut_hours": 4.309222,
+   "sun_altitude_deg": 8.69,
+   "km_to_edge_of_totality": 89.92,
+   "km_to_centre_line": 174.4
   },
   {
    "geonameid": 2164457,
@@ -1521,8 +1487,42 @@
    "magnitude": 0.97544,
    "max_eclipse_ut_hours": 3.951619,
    "sun_altitude_deg": 30.6,
-   "km_to_edge_of_totality": 92.72,
+   "km_to_edge_of_totality": 92.26,
    "km_to_centre_line": 187.45
+  },
+  {
+   "geonameid": 2173557,
+   "name": "Bulahdelah",
+   "country_code": "AU",
+   "country": "Australia",
+   "latitude": -32.40698,
+   "longitude": 152.21185,
+   "elevation_m": 13,
+   "population": 1480,
+   "timezone": "Australia/Sydney",
+   "obscuration_percent": 97.754,
+   "magnitude": 0.9748,
+   "max_eclipse_ut_hours": 4.041998,
+   "sun_altitude_deg": 29.53,
+   "km_to_edge_of_totality": 92.6,
+   "km_to_centre_line": 187.03
+  },
+  {
+   "geonameid": 2184512,
+   "name": "Pleasant Point",
+   "country_code": "NZ",
+   "country": "New Zealand",
+   "latitude": -44.26667,
+   "longitude": 171.13333,
+   "elevation_m": 89,
+   "population": 1470,
+   "timezone": "Pacific/Auckland",
+   "obscuration_percent": 97.725,
+   "magnitude": 0.97515,
+   "max_eclipse_ut_hours": 4.308991,
+   "sun_altitude_deg": 8.8,
+   "km_to_edge_of_totality": 92.8,
+   "km_to_centre_line": 177.34
   },
   {
    "geonameid": 2175076,
@@ -1538,8 +1538,8 @@
    "magnitude": 0.97342,
    "max_eclipse_ut_hours": 3.982158,
    "sun_altitude_deg": 32.37,
-   "km_to_edge_of_totality": 96.79,
-   "km_to_centre_line": 193.85
+   "km_to_edge_of_totality": 97.9,
+   "km_to_centre_line": 193.86
   },
   {
    "geonameid": 2144220,
@@ -1555,8 +1555,8 @@
    "magnitude": 0.97293,
    "max_eclipse_ut_hours": 3.964112,
    "sun_altitude_deg": 33.17,
-   "km_to_edge_of_totality": 99.2,
-   "km_to_centre_line": 196.13
+   "km_to_edge_of_totality": 99.74,
+   "km_to_centre_line": 196.14
   }
  ]
 }

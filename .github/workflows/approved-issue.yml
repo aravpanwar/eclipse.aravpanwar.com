@@ -35,9 +35,14 @@ jobs:
             | grep -oiE "(^|[^/[:alnum:]])#[0-9]+|github\.com/${REPO}/issues/[0-9]+" \
             | grep -oE '[0-9]+$' | sort -u || true)
 
+          # A failed lookup stops the check without closing anything: an
+          # outage on GitHub's side is not a missing approval.
           for n in $nums; do
-            approved=$(gh api "repos/${REPO}/issues/${n}" \
-              --jq 'select(.pull_request == null) | [.labels[].name] | index("approved") != null' 2>/dev/null || true)
+            if ! approved=$(gh api "repos/${REPO}/issues/${n}" \
+                --jq 'if .pull_request == null then ([.labels[].name] | index("approved") != null) else false end'); then
+              echo "couldn't look up issue #${n}, leaving the pull request open"
+              exit 1
+            fi
             if [ "$approved" = "true" ]; then
               echo "linked to approved issue #${n}"
               exit 0

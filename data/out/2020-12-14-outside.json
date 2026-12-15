@@ -9,7 +9,7 @@
   "AR": "Argentina",
   "CL": "Chile"
  },
- "count": 54,
+ "count": 53,
  "places": [
   {
    "geonameid": 3832899,
@@ -25,8 +25,8 @@
    "magnitude": 0.99954,
    "max_eclipse_ut_hours": 16.40129,
    "sun_altitude_deg": 72.08,
-   "km_to_edge_of_totality": 0.52,
-   "km_to_centre_line": 46.44
+   "km_to_edge_of_totality": 1.64,
+   "km_to_centre_line": 46.46
   },
   {
    "geonameid": 3862583,
@@ -42,8 +42,8 @@
    "magnitude": 0.99907,
    "max_eclipse_ut_hours": 16.401786,
    "sun_altitude_deg": 72.09,
-   "km_to_edge_of_totality": 2.19,
-   "km_to_centre_line": 48.1
+   "km_to_edge_of_totality": 3.3,
+   "km_to_centre_line": 48.12
   },
   {
    "geonameid": 3894894,
@@ -59,8 +59,8 @@
    "magnitude": 0.99861,
    "max_eclipse_ut_hours": 16.032695,
    "sun_altitude_deg": 71.98,
-   "km_to_edge_of_totality": 4.33,
-   "km_to_centre_line": 50.25
+   "km_to_edge_of_totality": 4.96,
+   "km_to_centre_line": 50.27
   },
   {
    "geonameid": 3841301,
@@ -76,7 +76,7 @@
    "magnitude": 0.99737,
    "max_eclipse_ut_hours": 16.168523,
    "sun_altitude_deg": 73.09,
-   "km_to_edge_of_totality": 7.94,
+   "km_to_edge_of_totality": 9.48,
    "km_to_centre_line": 54.72
   },
   {
@@ -93,25 +93,8 @@
    "magnitude": 0.99672,
    "max_eclipse_ut_hours": 16.006416,
    "sun_altitude_deg": 71.71,
-   "km_to_edge_of_totality": 10.39,
-   "km_to_centre_line": 56.99
-  },
-  {
-   "geonameid": 3880108,
-   "name": "Melipeuco",
-   "country_code": "CL",
-   "country": "Chile",
-   "latitude": -38.85243,
-   "longitude": -71.69334,
-   "elevation_m": 479,
-   "population": 2733,
-   "timezone": "America/Santiago",
-   "obscuration_percent": 99.782,
-   "magnitude": 0.99628,
-   "max_eclipse_ut_hours": 16.075919,
-   "sun_altitude_deg": 72.52,
-   "km_to_edge_of_totality": 11.87,
-   "km_to_centre_line": 58.69
+   "km_to_edge_of_totality": 11.74,
+   "km_to_centre_line": 57.02
   },
   {
    "geonameid": 3845977,
@@ -127,8 +110,25 @@
    "magnitude": 0.99651,
    "max_eclipse_ut_hours": 16.226927,
    "sun_altitude_deg": 72.18,
-   "km_to_edge_of_totality": 13.24,
-   "km_to_centre_line": 57.33
+   "km_to_edge_of_totality": 12.18,
+   "km_to_centre_line": 57.31
+  },
+  {
+   "geonameid": 3880108,
+   "name": "Melipeuco",
+   "country_code": "CL",
+   "country": "Chile",
+   "latitude": -38.85243,
+   "longitude": -71.69334,
+   "elevation_m": 479,
+   "population": 2733,
+   "timezone": "America/Santiago",
+   "obscuration_percent": 99.782,
+   "magnitude": 0.99628,
+   "max_eclipse_ut_hours": 16.075919,
+   "sun_altitude_deg": 72.52,
+   "km_to_edge_of_totality": 13.41,
+   "km_to_centre_line": 58.7
   },
   {
    "geonameid": 3868210,
@@ -144,25 +144,8 @@
    "magnitude": 0.9953,
    "max_eclipse_ut_hours": 16.054784,
    "sun_altitude_deg": 72.33,
-   "km_to_edge_of_totality": 15.5,
+   "km_to_edge_of_totality": 16.85,
    "km_to_centre_line": 62.15
-  },
-  {
-   "geonameid": 3883615,
-   "name": "Lautaro",
-   "country_code": "CL",
-   "country": "Chile",
-   "latitude": -38.53066,
-   "longitude": -72.43652,
-   "elevation_m": 217,
-   "population": 34268,
-   "timezone": "America/Santiago",
-   "obscuration_percent": 99.488,
-   "magnitude": 0.99304,
-   "max_eclipse_ut_hours": 16.04529,
-   "sun_altitude_deg": 72.3,
-   "km_to_edge_of_totality": 23.78,
-   "km_to_centre_line": 70.16
   },
   {
    "geonameid": 3836951,
@@ -178,8 +161,25 @@
    "magnitude": 0.99344,
    "max_eclipse_ut_hours": 16.108096,
    "sun_altitude_deg": 71.65,
-   "km_to_edge_of_totality": 24.73,
-   "km_to_centre_line": 68.44
+   "km_to_edge_of_totality": 23.22,
+   "km_to_centre_line": 68.42
+  },
+  {
+   "geonameid": 3883615,
+   "name": "Lautaro",
+   "country_code": "CL",
+   "country": "Chile",
+   "latitude": -38.53066,
+   "longitude": -72.43652,
+   "elevation_m": 217,
+   "population": 34268,
+   "timezone": "America/Santiago",
+   "obscuration_percent": 99.488,
+   "magnitude": 0.99304,
+   "max_eclipse_ut_hours": 16.04529,
+   "sun_altitude_deg": 72.3,
+   "km_to_edge_of_totality": 24.89,
+   "km_to_centre_line": 70.19
   },
   {
    "geonameid": 3889153,
@@ -195,8 +195,8 @@
    "magnitude": 0.99258,
    "max_eclipse_ut_hours": 16.031588,
    "sun_altitude_deg": 72.16,
-   "km_to_edge_of_totality": 25.92,
-   "km_to_centre_line": 71.82
+   "km_to_edge_of_totality": 26.52,
+   "km_to_centre_line": 71.84
   },
   {
    "geonameid": 11945652,
@@ -212,8 +212,8 @@
    "magnitude": 0.99053,
    "max_eclipse_ut_hours": 16.01944,
    "sun_altitude_deg": 72.07,
-   "km_to_edge_of_totality": 33.24,
-   "km_to_centre_line": 79.32
+   "km_to_edge_of_totality": 34.03,
+   "km_to_centre_line": 79.35
   },
   {
    "geonameid": 3881976,
@@ -229,25 +229,8 @@
    "magnitude": 0.99031,
    "max_eclipse_ut_hours": 16.055453,
    "sun_altitude_deg": 71.09,
-   "km_to_edge_of_totality": 36.57,
+   "km_to_edge_of_totality": 34.66,
    "km_to_centre_line": 79.85
-  },
-  {
-   "geonameid": 3876480,
-   "name": "Perquenco",
-   "country_code": "CL",
-   "country": "Chile",
-   "latitude": -38.42178,
-   "longitude": -72.3773,
-   "elevation_m": 304,
-   "population": 3654,
-   "timezone": "America/Santiago",
-   "obscuration_percent": 99.106,
-   "magnitude": 0.98937,
-   "max_eclipse_ut_hours": 16.045439,
-   "sun_altitude_deg": 72.42,
-   "km_to_edge_of_totality": 36.92,
-   "km_to_centre_line": 83.32
   },
   {
    "geonameid": 3835297,
@@ -263,8 +246,25 @@
    "magnitude": 0.98982,
    "max_eclipse_ut_hours": 16.327215,
    "sun_altitude_deg": 71.64,
-   "km_to_edge_of_totality": 37.25,
-   "km_to_centre_line": 81.17
+   "km_to_edge_of_totality": 36.21,
+   "km_to_centre_line": 81.14
+  },
+  {
+   "geonameid": 3876480,
+   "name": "Perquenco",
+   "country_code": "CL",
+   "country": "Chile",
+   "latitude": -38.42178,
+   "longitude": -72.3773,
+   "elevation_m": 304,
+   "population": 3654,
+   "timezone": "America/Santiago",
+   "obscuration_percent": 99.106,
+   "magnitude": 0.98937,
+   "max_eclipse_ut_hours": 16.045439,
+   "sun_altitude_deg": 72.42,
+   "km_to_edge_of_totality": 38.04,
+   "km_to_centre_line": 83.35
   },
   {
    "geonameid": 3868707,
@@ -280,8 +280,8 @@
    "magnitude": 0.98806,
    "max_eclipse_ut_hours": 16.040383,
    "sun_altitude_deg": 70.85,
-   "km_to_edge_of_totality": 44.2,
-   "km_to_centre_line": 87.98
+   "km_to_edge_of_totality": 42.75,
+   "km_to_centre_line": 87.95
   },
   {
    "geonameid": 3869381,
@@ -297,8 +297,8 @@
    "magnitude": 0.98684,
    "max_eclipse_ut_hours": 16.032504,
    "sun_altitude_deg": 72.35,
-   "km_to_edge_of_totality": 46.37,
-   "km_to_centre_line": 92.34
+   "km_to_edge_of_totality": 47.02,
+   "km_to_centre_line": 92.35
   },
   {
    "geonameid": 3881179,
@@ -314,25 +314,8 @@
    "magnitude": 0.98641,
    "max_eclipse_ut_hours": 16.023028,
    "sun_altitude_deg": 72.24,
-   "km_to_edge_of_totality": 47.93,
-   "km_to_centre_line": 93.83
-  },
-  {
-   "geonameid": 3892935,
-   "name": "Curacautín",
-   "country_code": "CL",
-   "country": "Chile",
-   "latitude": -38.44064,
-   "longitude": -71.88923,
-   "elevation_m": 537,
-   "population": 12837,
-   "timezone": "America/Santiago",
-   "obscuration_percent": 98.712,
-   "magnitude": 0.98582,
-   "max_eclipse_ut_hours": 16.062426,
-   "sun_altitude_deg": 72.71,
-   "km_to_edge_of_totality": 49.25,
-   "km_to_centre_line": 96.01
+   "km_to_edge_of_totality": 48.54,
+   "km_to_centre_line": 93.87
   },
   {
    "geonameid": 3889221,
@@ -348,8 +331,25 @@
    "magnitude": 0.98607,
    "max_eclipse_ut_hours": 16.073702,
    "sun_altitude_deg": 71.13,
-   "km_to_edge_of_totality": 50.55,
+   "km_to_edge_of_totality": 49.8,
    "km_to_centre_line": 94.99
+  },
+  {
+   "geonameid": 3892935,
+   "name": "Curacautín",
+   "country_code": "CL",
+   "country": "Chile",
+   "latitude": -38.44064,
+   "longitude": -71.88923,
+   "elevation_m": 537,
+   "population": 12837,
+   "timezone": "America/Santiago",
+   "obscuration_percent": 98.712,
+   "magnitude": 0.98582,
+   "max_eclipse_ut_hours": 16.062426,
+   "sun_altitude_deg": 72.71,
+   "km_to_edge_of_totality": 50.73,
+   "km_to_centre_line": 96.06
   },
   {
    "geonameid": 3855121,
@@ -365,8 +365,8 @@
    "magnitude": 0.9849,
    "max_eclipse_ut_hours": 16.344473,
    "sun_altitude_deg": 73.07,
-   "km_to_edge_of_totality": 52.57,
-   "km_to_centre_line": 98.53
+   "km_to_edge_of_totality": 53.6,
+   "km_to_centre_line": 98.57
   },
   {
    "geonameid": 3893690,
@@ -382,8 +382,8 @@
    "magnitude": 0.98492,
    "max_eclipse_ut_hours": 16.00937,
    "sun_altitude_deg": 72.11,
-   "km_to_edge_of_totality": 52.63,
-   "km_to_centre_line": 99.15
+   "km_to_edge_of_totality": 53.85,
+   "km_to_centre_line": 99.18
   },
   {
    "geonameid": 3832132,
@@ -399,25 +399,8 @@
    "magnitude": 0.98488,
    "max_eclipse_ut_hours": 16.132632,
    "sun_altitude_deg": 73.32,
-   "km_to_edge_of_totality": 53.49,
-   "km_to_centre_line": 99.4
-  },
-  {
-   "geonameid": 3874612,
-   "name": "Purén",
-   "country_code": "CL",
-   "country": "Chile",
-   "latitude": -38.0334,
-   "longitude": -73.07145,
-   "elevation_m": 106,
-   "population": 11815,
-   "timezone": "America/Santiago",
-   "obscuration_percent": 98.508,
-   "magnitude": 0.98404,
-   "max_eclipse_ut_hours": 16.015063,
-   "sun_altitude_deg": 72.21,
-   "km_to_edge_of_totality": 56.01,
-   "km_to_centre_line": 102.34
+   "km_to_edge_of_totality": 54.12,
+   "km_to_centre_line": 99.42
   },
   {
    "geonameid": 3893516,
@@ -433,25 +416,25 @@
    "magnitude": 0.98436,
    "max_eclipse_ut_hours": 16.035637,
    "sun_altitude_deg": 70.68,
-   "km_to_edge_of_totality": 57.24,
-   "km_to_centre_line": 101.18
+   "km_to_edge_of_totality": 56.01,
+   "km_to_centre_line": 101.19
   },
   {
-   "geonameid": 3868326,
-   "name": "Victoria",
+   "geonameid": 3874612,
+   "name": "Purén",
    "country_code": "CL",
    "country": "Chile",
-   "latitude": -38.23291,
-   "longitude": -72.33292,
-   "elevation_m": 355,
-   "population": 32448,
+   "latitude": -38.0334,
+   "longitude": -73.07145,
+   "elevation_m": 106,
+   "population": 11815,
    "timezone": "America/Santiago",
-   "obscuration_percent": 98.442,
-   "magnitude": 0.98347,
-   "max_eclipse_ut_hours": 16.043721,
-   "sun_altitude_deg": 72.58,
-   "km_to_edge_of_totality": 58.01,
-   "km_to_centre_line": 104.38
+   "obscuration_percent": 98.508,
+   "magnitude": 0.98404,
+   "max_eclipse_ut_hours": 16.015063,
+   "sun_altitude_deg": 72.21,
+   "km_to_edge_of_totality": 57.01,
+   "km_to_centre_line": 102.33
   },
   {
    "geonameid": 3877744,
@@ -467,8 +450,25 @@
    "magnitude": 0.98378,
    "max_eclipse_ut_hours": 16.056596,
    "sun_altitude_deg": 70.89,
-   "km_to_edge_of_totality": 59.99,
+   "km_to_edge_of_totality": 58.05,
    "km_to_centre_line": 103.24
+  },
+  {
+   "geonameid": 3868326,
+   "name": "Victoria",
+   "country_code": "CL",
+   "country": "Chile",
+   "latitude": -38.23291,
+   "longitude": -72.33292,
+   "elevation_m": 355,
+   "population": 32448,
+   "timezone": "America/Santiago",
+   "obscuration_percent": 98.442,
+   "magnitude": 0.98347,
+   "max_eclipse_ut_hours": 16.043721,
+   "sun_altitude_deg": 72.58,
+   "km_to_edge_of_totality": 59.09,
+   "km_to_centre_line": 104.42
   },
   {
    "geonameid": 3882534,
@@ -484,8 +484,8 @@
    "magnitude": 0.98196,
    "max_eclipse_ut_hours": 16.080485,
    "sun_altitude_deg": 73.01,
-   "km_to_edge_of_totality": 63.07,
-   "km_to_centre_line": 109.87
+   "km_to_edge_of_totality": 64.58,
+   "km_to_centre_line": 109.92
   },
   {
    "geonameid": 3844832,
@@ -501,8 +501,8 @@
    "magnitude": 0.98054,
    "max_eclipse_ut_hours": 16.131598,
    "sun_altitude_deg": 73.45,
-   "km_to_edge_of_totality": 68.9,
-   "km_to_centre_line": 114.78
+   "km_to_edge_of_totality": 69.5,
+   "km_to_centre_line": 114.79
   },
   {
    "geonameid": 3881357,
@@ -518,42 +518,8 @@
    "magnitude": 0.98043,
    "max_eclipse_ut_hours": 16.022226,
    "sun_altitude_deg": 72.42,
-   "km_to_edge_of_totality": 69.23,
-   "km_to_centre_line": 115.18
-  },
-  {
-   "geonameid": 3950116,
-   "name": "Cañete",
-   "country_code": "CL",
-   "country": "Chile",
-   "latitude": -37.8,
-   "longitude": -73.38333,
-   "elevation_m": 70,
-   "population": 31805,
-   "timezone": "America/Santiago",
-   "obscuration_percent": 98.038,
-   "magnitude": 0.98003,
-   "max_eclipse_ut_hours": 16.000275,
-   "sun_altitude_deg": 72.14,
-   "km_to_edge_of_totality": 69.81,
-   "km_to_centre_line": 116.63
-  },
-  {
-   "geonameid": 3859552,
-   "name": "Cutral-Có",
-   "country_code": "AR",
-   "country": "Argentina",
-   "latitude": -38.93424,
-   "longitude": -69.23052,
-   "elevation_m": 613,
-   "population": 47380,
-   "timezone": "America/Argentina/Salta",
-   "obscuration_percent": 97.989,
-   "magnitude": 0.97961,
-   "max_eclipse_ut_hours": 16.162325,
-   "sun_altitude_deg": 73.63,
-   "km_to_edge_of_totality": 71.24,
-   "km_to_centre_line": 117.96
+   "km_to_edge_of_totality": 69.87,
+   "km_to_centre_line": 115.22
   },
   {
    "geonameid": 3844933,
@@ -569,25 +535,42 @@
    "magnitude": 0.98033,
    "max_eclipse_ut_hours": 16.211379,
    "sun_altitude_deg": 71.66,
-   "km_to_edge_of_totality": 71.81,
-   "km_to_centre_line": 115.06
+   "km_to_edge_of_totality": 69.92,
+   "km_to_centre_line": 115.01
   },
   {
-   "geonameid": 3840896,
-   "name": "Plaza Huincul",
+   "geonameid": 3950116,
+   "name": "Cañete",
+   "country_code": "CL",
+   "country": "Chile",
+   "latitude": -37.8,
+   "longitude": -73.38333,
+   "elevation_m": 70,
+   "population": 31805,
+   "timezone": "America/Santiago",
+   "obscuration_percent": 98.038,
+   "magnitude": 0.98003,
+   "max_eclipse_ut_hours": 16.000275,
+   "sun_altitude_deg": 72.14,
+   "km_to_edge_of_totality": 71.32,
+   "km_to_centre_line": 116.65
+  },
+  {
+   "geonameid": 3859552,
+   "name": "Cutral-Có",
    "country_code": "AR",
    "country": "Argentina",
-   "latitude": -38.93012,
-   "longitude": -69.20778,
-   "elevation_m": 585,
-   "population": 12273,
+   "latitude": -38.93424,
+   "longitude": -69.23052,
+   "elevation_m": 613,
+   "population": 47380,
    "timezone": "America/Argentina/Salta",
-   "obscuration_percent": 97.954,
-   "magnitude": 0.97932,
-   "max_eclipse_ut_hours": 16.163065,
-   "sun_altitude_deg": 73.65,
-   "km_to_edge_of_totality": 72.25,
-   "km_to_centre_line": 118.99
+   "obscuration_percent": 97.989,
+   "magnitude": 0.97961,
+   "max_eclipse_ut_hours": 16.162325,
+   "sun_altitude_deg": 73.63,
+   "km_to_edge_of_totality": 72.71,
+   "km_to_centre_line": 118.0
   },
   {
    "geonameid": 3875595,
@@ -603,8 +586,25 @@
    "magnitude": 0.97967,
    "max_eclipse_ut_hours": 16.073758,
    "sun_altitude_deg": 70.93,
-   "km_to_edge_of_totality": 73.46,
-   "km_to_centre_line": 117.9
+   "km_to_edge_of_totality": 72.73,
+   "km_to_centre_line": 117.91
+  },
+  {
+   "geonameid": 3840896,
+   "name": "Plaza Huincul",
+   "country_code": "AR",
+   "country": "Argentina",
+   "latitude": -38.93012,
+   "longitude": -69.20778,
+   "elevation_m": 585,
+   "population": 12273,
+   "timezone": "America/Argentina/Salta",
+   "obscuration_percent": 97.954,
+   "magnitude": 0.97932,
+   "max_eclipse_ut_hours": 16.163065,
+   "sun_altitude_deg": 73.65,
+   "km_to_edge_of_totality": 73.73,
+   "km_to_centre_line": 119.02
   },
   {
    "geonameid": 3890015,
@@ -620,8 +620,8 @@
    "magnitude": 0.97885,
    "max_eclipse_ut_hours": 16.039389,
    "sun_altitude_deg": 72.68,
-   "km_to_edge_of_totality": 74.59,
-   "km_to_centre_line": 120.84
+   "km_to_edge_of_totality": 75.53,
+   "km_to_centre_line": 120.87
   },
   {
    "geonameid": 3835024,
@@ -637,8 +637,8 @@
    "magnitude": 0.97843,
    "max_eclipse_ut_hours": 16.410109,
    "sun_altitude_deg": 72.6,
-   "km_to_edge_of_totality": 75.63,
-   "km_to_centre_line": 121.28
+   "km_to_edge_of_totality": 76.5,
+   "km_to_centre_line": 121.3
   },
   {
    "geonameid": 3883457,
@@ -654,8 +654,8 @@
    "magnitude": 0.97691,
    "max_eclipse_ut_hours": 15.987594,
    "sun_altitude_deg": 72.05,
-   "km_to_edge_of_totality": 80.69,
-   "km_to_centre_line": 127.77
+   "km_to_edge_of_totality": 82.49,
+   "km_to_centre_line": 127.81
   },
   {
    "geonameid": 3835372,
@@ -671,8 +671,8 @@
    "magnitude": 0.97626,
    "max_eclipse_ut_hours": 16.191501,
    "sun_altitude_deg": 73.83,
-   "km_to_edge_of_totality": 83.08,
-   "km_to_centre_line": 129.67
+   "km_to_edge_of_totality": 84.44,
+   "km_to_centre_line": 129.7
   },
   {
    "geonameid": 3894177,
@@ -688,25 +688,8 @@
    "magnitude": 0.97618,
    "max_eclipse_ut_hours": 16.035445,
    "sun_altitude_deg": 72.71,
-   "km_to_edge_of_totality": 84.23,
+   "km_to_edge_of_totality": 85.03,
    "km_to_centre_line": 130.37
-  },
-  {
-   "geonameid": 3882460,
-   "name": "Los Álamos",
-   "country_code": "CL",
-   "country": "Chile",
-   "latitude": -37.62797,
-   "longitude": -73.46008,
-   "elevation_m": 178,
-   "population": 19494,
-   "timezone": "America/Santiago",
-   "obscuration_percent": 97.523,
-   "magnitude": 0.97573,
-   "max_eclipse_ut_hours": 15.994528,
-   "sun_altitude_deg": 72.19,
-   "km_to_edge_of_totality": 85.04,
-   "km_to_centre_line": 132.04
   },
   {
    "geonameid": 3848216,
@@ -722,8 +705,8 @@
    "magnitude": 0.97599,
    "max_eclipse_ut_hours": 16.116536,
    "sun_altitude_deg": 73.5,
-   "km_to_edge_of_totality": 85.14,
-   "km_to_centre_line": 130.97
+   "km_to_edge_of_totality": 85.67,
+   "km_to_centre_line": 131.0
   },
   {
    "geonameid": 3860475,
@@ -739,8 +722,25 @@
    "magnitude": 0.97593,
    "max_eclipse_ut_hours": 16.156762,
    "sun_altitude_deg": 71.37,
-   "km_to_edge_of_totality": 86.33,
-   "km_to_centre_line": 130.95
+   "km_to_edge_of_totality": 85.77,
+   "km_to_centre_line": 130.9
+  },
+  {
+   "geonameid": 3882460,
+   "name": "Los Álamos",
+   "country_code": "CL",
+   "country": "Chile",
+   "latitude": -37.62797,
+   "longitude": -73.46008,
+   "elevation_m": 178,
+   "population": 19494,
+   "timezone": "America/Santiago",
+   "obscuration_percent": 97.523,
+   "magnitude": 0.97573,
+   "max_eclipse_ut_hours": 15.994528,
+   "sun_altitude_deg": 72.19,
+   "km_to_edge_of_totality": 86.7,
+   "km_to_centre_line": 132.03
   },
   {
    "geonameid": 3883629,
@@ -756,8 +756,8 @@
    "magnitude": 0.97557,
    "max_eclipse_ut_hours": 16.053824,
    "sun_altitude_deg": 70.6,
-   "km_to_edge_of_totality": 89.35,
-   "km_to_centre_line": 132.65
+   "km_to_edge_of_totality": 87.49,
+   "km_to_centre_line": 132.64
   },
   {
    "geonameid": 3873145,
@@ -773,8 +773,8 @@
    "magnitude": 0.97541,
    "max_eclipse_ut_hours": 16.058585,
    "sun_altitude_deg": 70.64,
-   "km_to_edge_of_totality": 90.03,
-   "km_to_centre_line": 133.24
+   "km_to_edge_of_totality": 88.05,
+   "km_to_centre_line": 133.22
   },
   {
    "geonameid": 3899629,
@@ -790,8 +790,8 @@
    "magnitude": 0.97396,
    "max_eclipse_ut_hours": 16.022974,
    "sun_altitude_deg": 72.63,
-   "km_to_edge_of_totality": 92.3,
-   "km_to_centre_line": 138.21
+   "km_to_edge_of_totality": 92.9,
+   "km_to_centre_line": 138.26
   },
   {
    "geonameid": 3840885,
@@ -807,8 +807,8 @@
    "magnitude": 0.97345,
    "max_eclipse_ut_hours": 16.197924,
    "sun_altitude_deg": 73.93,
-   "km_to_edge_of_totality": 93.22,
-   "km_to_centre_line": 139.64
+   "km_to_edge_of_totality": 94.43,
+   "km_to_centre_line": 139.67
   },
   {
    "geonameid": 12035897,
@@ -824,8 +824,8 @@
    "magnitude": 0.97339,
    "max_eclipse_ut_hours": 16.201422,
    "sun_altitude_deg": 73.93,
-   "km_to_edge_of_totality": 93.5,
-   "km_to_centre_line": 139.84
+   "km_to_edge_of_totality": 94.61,
+   "km_to_centre_line": 139.86
   },
   {
    "geonameid": 3832711,
@@ -841,8 +841,8 @@
    "magnitude": 0.97345,
    "max_eclipse_ut_hours": 16.107817,
    "sun_altitude_deg": 71.01,
-   "km_to_edge_of_totality": 96.23,
-   "km_to_centre_line": 139.9
+   "km_to_edge_of_totality": 94.72,
+   "km_to_centre_line": 139.88
   },
   {
    "geonameid": 12556762,
@@ -858,59 +858,8 @@
    "magnitude": 0.9726,
    "max_eclipse_ut_hours": 16.212649,
    "sun_altitude_deg": 73.97,
-   "km_to_edge_of_totality": 96.7,
-   "km_to_centre_line": 142.59
-  },
-  {
-   "geonameid": 12556753,
-   "name": "Barrio Chacra Monte",
-   "country_code": "AR",
-   "country": "Argentina",
-   "latitude": -39.0515,
-   "longitude": -67.63573,
-   "elevation_m": 226,
-   "population": 3657,
-   "timezone": "America/Argentina/Salta",
-   "obscuration_percent": 97.06,
-   "magnitude": 0.97193,
-   "max_eclipse_ut_hours": 16.220229,
-   "sun_altitude_deg": 73.99,
-   "km_to_edge_of_totality": 99.21,
-   "km_to_centre_line": 144.97
-  },
-  {
-   "geonameid": 3843123,
-   "name": "Neuquén",
-   "country_code": "AR",
-   "country": "Argentina",
-   "latitude": -38.95078,
-   "longitude": -68.0592,
-   "elevation_m": 281,
-   "population": 231198,
-   "timezone": "America/Argentina/Salta",
-   "obscuration_percent": 97.041,
-   "magnitude": 0.97177,
-   "max_eclipse_ut_hours": 16.20389,
-   "sun_altitude_deg": 73.99,
-   "km_to_edge_of_totality": 99.35,
-   "km_to_centre_line": 145.62
-  },
-  {
-   "geonameid": 3853786,
-   "name": "Ingeniero Jacobacci",
-   "country_code": "AR",
-   "country": "Argentina",
-   "latitude": -41.3292,
-   "longitude": -69.55015,
-   "elevation_m": 872,
-   "population": 8088,
-   "timezone": "America/Argentina/Salta",
-   "obscuration_percent": 97.088,
-   "magnitude": 0.97218,
-   "max_eclipse_ut_hours": 16.184483,
-   "sun_altitude_deg": 71.35,
-   "km_to_edge_of_totality": 99.69,
-   "km_to_centre_line": 144.2
+   "km_to_edge_of_totality": 97.38,
+   "km_to_centre_line": 142.64
   },
   {
    "geonameid": 3871865,
@@ -926,8 +875,42 @@
    "magnitude": 0.97267,
    "max_eclipse_ut_hours": 16.058118,
    "sun_altitude_deg": 70.55,
-   "km_to_edge_of_totality": 99.82,
-   "km_to_centre_line": 143.04
+   "km_to_edge_of_totality": 97.86,
+   "km_to_centre_line": 143.02
+  },
+  {
+   "geonameid": 3853786,
+   "name": "Ingeniero Jacobacci",
+   "country_code": "AR",
+   "country": "Argentina",
+   "latitude": -41.3292,
+   "longitude": -69.55015,
+   "elevation_m": 872,
+   "population": 8088,
+   "timezone": "America/Argentina/Salta",
+   "obscuration_percent": 97.088,
+   "magnitude": 0.97218,
+   "max_eclipse_ut_hours": 16.184483,
+   "sun_altitude_deg": 71.35,
+   "km_to_edge_of_totality": 99.09,
+   "km_to_centre_line": 144.19
+  },
+  {
+   "geonameid": 12556753,
+   "name": "Barrio Chacra Monte",
+   "country_code": "AR",
+   "country": "Argentina",
+   "latitude": -39.0515,
+   "longitude": -67.63573,
+   "elevation_m": 226,
+   "population": 3657,
+   "timezone": "America/Argentina/Salta",
+   "obscuration_percent": 97.06,
+   "magnitude": 0.97193,
+   "max_eclipse_ut_hours": 16.220229,
+   "sun_altitude_deg": 73.99,
+   "km_to_edge_of_totality": 99.76,
+   "km_to_centre_line": 144.99
   }
  ]
 }
